@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "regime": {
+    "status": "DEPLOYING",
+    "strict_throttle": 1.0,
+    "index_above_ema100": true,
+    "breadth_above_ema50_pct": 50.2,
+    "fdm": 1.11
+  },
+  "profiles": {
+    "defensive": {
+      "equity_pct": 62.0,
+      "liquid_bond_pct": 38.0,
+      "open_heat_pct": 6.14,
+      "active_positions": 13,
+      "max_positions": 20
+    },
+    "balanced": {
+      "equity_pct": 100.0,
+      "liquid_bond_pct": 0.0,
+      "open_heat_pct": 10.31,
+      "active_positions": 11,
+      "max_positions": 20
+    }
+  }
+}
