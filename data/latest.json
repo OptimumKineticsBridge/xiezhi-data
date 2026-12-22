@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T07:22:05.699300+00:00",
+  "generated_at_utc": "2026-12-22T07:45:21.779948+00:00",
   "last_market_date": "2026-12-18",
   "universe": "nifty500",
   "cost_assumption_bps": 23.0,
@@ -13328,5 +13328,3575 @@
       "ann_vol_pct": 26.9,
       "turnover_20d_cr": 308.4
     }
-  ]
+  ],
+  "universe_snapshot": {
+    "360ONE": {
+      "sector": "Financial Services",
+      "close": 1265.0,
+      "confidence": 7.96,
+      "ann_vol_pct": 32.7,
+      "stop_pct": 10.29,
+      "turnover_20d_cr": 109.7
+    },
+    "AADHARHFC": {
+      "sector": "Financial Services",
+      "close": 397.85,
+      "confidence": -12.68,
+      "ann_vol_pct": 24.8,
+      "stop_pct": 7.83,
+      "turnover_20d_cr": 12.8
+    },
+    "AARTIIND": {
+      "sector": "Chemicals",
+      "close": 454.35,
+      "confidence": -0.96,
+      "ann_vol_pct": 30.6,
+      "stop_pct": 9.64,
+      "turnover_20d_cr": 22.8
+    },
+    "AAVAS": {
+      "sector": "Financial Services",
+      "close": 1089.6,
+      "confidence": -17.49,
+      "ann_vol_pct": 30.1,
+      "stop_pct": 9.49,
+      "turnover_20d_cr": 22.0
+    },
+    "ABB": {
+      "sector": "Capital Goods",
+      "close": 7507.5,
+      "confidence": 7.72,
+      "ann_vol_pct": 27.1,
+      "stop_pct": 8.53,
+      "turnover_20d_cr": 188.5
+    },
+    "ABBOTINDIA": {
+      "sector": "Healthcare",
+      "close": 27120.0,
+      "confidence": 1.03,
+      "ann_vol_pct": 25.3,
+      "stop_pct": 7.96,
+      "turnover_20d_cr": 18.6
+    },
+    "ABCAPITAL": {
+      "sector": "Financial Services",
+      "close": 409.35,
+      "confidence": 8.86,
+      "ann_vol_pct": 29.5,
+      "stop_pct": 9.3,
+      "turnover_20d_cr": 115.1
+    },
+    "ABDL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 797.2,
+      "confidence": 16.08,
+      "ann_vol_pct": 35.5,
+      "stop_pct": 11.17,
+      "turnover_20d_cr": 49.3
+    },
+    "ABREL": {
+      "sector": "Realty",
+      "close": 1263.6,
+      "confidence": -6.3,
+      "ann_vol_pct": 37.0,
+      "stop_pct": 11.66,
+      "turnover_20d_cr": 20.2
+    },
+    "ABSLAMC": {
+      "sector": "Financial Services",
+      "close": 894.15,
+      "confidence": -5.6,
+      "ann_vol_pct": 32.4,
+      "stop_pct": 10.22,
+      "turnover_20d_cr": 16.1
+    },
+    "ACC": {
+      "sector": "Construction Materials",
+      "close": 1077.4,
+      "confidence": -17.08,
+      "ann_vol_pct": 25.5,
+      "stop_pct": 8.04,
+      "turnover_20d_cr": 18.8
+    },
+    "ACE": {
+      "sector": "Capital Goods",
+      "close": 1380.9,
+      "confidence": 14.38,
+      "ann_vol_pct": 37.4,
+      "stop_pct": 11.77,
+      "turnover_20d_cr": 63.8
+    },
+    "ACUTAAS": {
+      "sector": "Healthcare",
+      "close": 4253.6,
+      "confidence": 19.88,
+      "ann_vol_pct": 37.5,
+      "stop_pct": 11.82,
+      "turnover_20d_cr": 169.8
+    },
+    "ADANIENSOL": {
+      "sector": "Power",
+      "close": 1315.0,
+      "confidence": 1.08,
+      "ann_vol_pct": 36.8,
+      "stop_pct": 11.58,
+      "turnover_20d_cr": 317.3
+    },
+    "ADANIENT": {
+      "sector": "Metals & Mining",
+      "close": 2385.8,
+      "confidence": -5.44,
+      "ann_vol_pct": 30.2,
+      "stop_pct": 9.5,
+      "turnover_20d_cr": 445.4
+    },
+    "ADANIGREEN": {
+      "sector": "Power",
+      "close": 1122.9,
+      "confidence": -2.87,
+      "ann_vol_pct": 37.4,
+      "stop_pct": 11.77,
+      "turnover_20d_cr": 528.8
+    },
+    "ADANIPORTS": {
+      "sector": "Services",
+      "close": 1825.4,
+      "confidence": 9.65,
+      "ann_vol_pct": 24.8,
+      "stop_pct": 7.81,
+      "turnover_20d_cr": 551.7
+    },
+    "ADANIPOWER": {
+      "sector": "Power",
+      "close": 190.12,
+      "confidence": 1.18,
+      "ann_vol_pct": 35.5,
+      "stop_pct": 11.17,
+      "turnover_20d_cr": 1633.7
+    },
+    "AEGISLOG": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1468.6,
+      "confidence": 13.03,
+      "ann_vol_pct": 47.0,
+      "stop_pct": 14.81,
+      "turnover_20d_cr": 109.1
+    },
+    "AETHER": {
+      "sector": "Chemicals",
+      "close": 2015.6,
+      "confidence": 19.83,
+      "ann_vol_pct": 38.5,
+      "stop_pct": 12.14,
+      "turnover_20d_cr": 70.7
+    },
+    "AFFLE": {
+      "sector": "Information Technology",
+      "close": 1444.9,
+      "confidence": -0.7,
+      "ann_vol_pct": 35.5,
+      "stop_pct": 11.18,
+      "turnover_20d_cr": 33.2
+    },
+    "AIAENG": {
+      "sector": "Capital Goods",
+      "close": 3133.6,
+      "confidence": -17.29,
+      "ann_vol_pct": 27.5,
+      "stop_pct": 8.65,
+      "turnover_20d_cr": 34.4
+    },
+    "AIIL": {
+      "sector": "Financial Services",
+      "close": 516.4,
+      "confidence": 0.58,
+      "ann_vol_pct": 38.0,
+      "stop_pct": 11.96,
+      "turnover_20d_cr": 4.7
+    },
+    "AJANTPHARM": {
+      "sector": "Healthcare",
+      "close": 3357.3,
+      "confidence": 5.86,
+      "ann_vol_pct": 22.4,
+      "stop_pct": 7.06,
+      "turnover_20d_cr": 29.1
+    },
+    "ALKEM": {
+      "sector": "Healthcare",
+      "close": 5392.5,
+      "confidence": -2.28,
+      "ann_vol_pct": 23.9,
+      "stop_pct": 7.53,
+      "turnover_20d_cr": 68.7
+    },
+    "AMBER": {
+      "sector": "Consumer Durables",
+      "close": 6515.0,
+      "confidence": -4.9,
+      "ann_vol_pct": 40.9,
+      "stop_pct": 12.88,
+      "turnover_20d_cr": 148.8
+    },
+    "AMBUJACEM": {
+      "sector": "Construction Materials",
+      "close": 341.0,
+      "confidence": -16.38,
+      "ann_vol_pct": 27.1,
+      "stop_pct": 8.54,
+      "turnover_20d_cr": 93.5
+    },
+    "ANANDRATHI": {
+      "sector": "Financial Services",
+      "close": 2540.0,
+      "confidence": 20.0,
+      "ann_vol_pct": 21.8,
+      "stop_pct": 6.87,
+      "turnover_20d_cr": 76.1
+    },
+    "ANANTRAJ": {
+      "sector": "Realty",
+      "close": 411.15,
+      "confidence": -14.89,
+      "ann_vol_pct": 36.1,
+      "stop_pct": 11.37,
+      "turnover_20d_cr": 44.0
+    },
+    "ANGELONE": {
+      "sector": "Financial Services",
+      "close": 402.7,
+      "confidence": 12.96,
+      "ann_vol_pct": 40.2,
+      "stop_pct": 12.66,
+      "turnover_20d_cr": 412.3
+    },
+    "ANURAS": {
+      "sector": "Chemicals",
+      "close": 1431.9,
+      "confidence": 10.18,
+      "ann_vol_pct": 24.6,
+      "stop_pct": 7.76,
+      "turnover_20d_cr": 62.4
+    },
+    "APARINDS": {
+      "sector": "Capital Goods",
+      "close": 16113.0,
+      "confidence": 5.23,
+      "ann_vol_pct": 45.7,
+      "stop_pct": 14.39,
+      "turnover_20d_cr": 267.6
+    },
+    "APLAPOLLO": {
+      "sector": "Capital Goods",
+      "close": 1650.7,
+      "confidence": -4.64,
+      "ann_vol_pct": 56.7,
+      "stop_pct": 17.87,
+      "turnover_20d_cr": 1538.7
+    },
+    "APOLLOHOSP": {
+      "sector": "Healthcare",
+      "close": 9628.0,
+      "confidence": 11.97,
+      "ann_vol_pct": 24.9,
+      "stop_pct": 7.86,
+      "turnover_20d_cr": 395.6
+    },
+    "APOLLOTYRE": {
+      "sector": "Automobile and Auto Components",
+      "close": 439.1,
+      "confidence": -0.85,
+      "ann_vol_pct": 31.5,
+      "stop_pct": 9.92,
+      "turnover_20d_cr": 56.5
+    },
+    "APTUS": {
+      "sector": "Financial Services",
+      "close": 164.2,
+      "confidence": -19.98,
+      "ann_vol_pct": 34.9,
+      "stop_pct": 10.98,
+      "turnover_20d_cr": 42.0
+    },
+    "ARE&M": {
+      "sector": "Automobile and Auto Components",
+      "close": 707.9,
+      "confidence": -15.71,
+      "ann_vol_pct": 23.5,
+      "stop_pct": 7.39,
+      "turnover_20d_cr": 17.8
+    },
+    "ASAHIINDIA": {
+      "sector": "Automobile and Auto Components",
+      "close": 1167.2,
+      "confidence": 15.47,
+      "ann_vol_pct": 34.0,
+      "stop_pct": 10.72,
+      "turnover_20d_cr": 13.8
+    },
+    "ASHOKLEY": {
+      "sector": "Capital Goods",
+      "close": 146.57,
+      "confidence": -4.25,
+      "ann_vol_pct": 34.3,
+      "stop_pct": 10.81,
+      "turnover_20d_cr": 305.0
+    },
+    "ASIANPAINT": {
+      "sector": "Consumer Durables",
+      "close": 2536.7,
+      "confidence": -0.32,
+      "ann_vol_pct": 21.5,
+      "stop_pct": 6.78,
+      "turnover_20d_cr": 209.8
+    },
+    "ASTERDM": {
+      "sector": "Healthcare",
+      "close": 880.0,
+      "confidence": 7.17,
+      "ann_vol_pct": 37.1,
+      "stop_pct": 11.69,
+      "turnover_20d_cr": 127.4
+    },
+    "ASTRAL": {
+      "sector": "Capital Goods",
+      "close": 1221.3,
+      "confidence": -13.85,
+      "ann_vol_pct": 27.8,
+      "stop_pct": 8.77,
+      "turnover_20d_cr": 47.8
+    },
+    "ATGL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 514.15,
+      "confidence": -12.95,
+      "ann_vol_pct": 29.4,
+      "stop_pct": 9.28,
+      "turnover_20d_cr": 17.9
+    },
+    "ATUL": {
+      "sector": "Chemicals",
+      "close": 5061.0,
+      "confidence": -17.96,
+      "ann_vol_pct": 22.1,
+      "stop_pct": 6.95,
+      "turnover_20d_cr": 16.7
+    },
+    "AUBANK": {
+      "sector": "Financial Services",
+      "close": 958.3,
+      "confidence": -1.51,
+      "ann_vol_pct": 30.5,
+      "stop_pct": 9.62,
+      "turnover_20d_cr": 227.5
+    },
+    "AUROPHARMA": {
+      "sector": "Healthcare",
+      "close": 1929.4,
+      "confidence": 19.67,
+      "ann_vol_pct": 27.9,
+      "stop_pct": 8.79,
+      "turnover_20d_cr": 218.6
+    },
+    "AVANTIFEED": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 794.2,
+      "confidence": -9.89,
+      "ann_vol_pct": 54.1,
+      "stop_pct": 17.05,
+      "turnover_20d_cr": 208.8
+    },
+    "AWL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 157.11,
+      "confidence": -17.01,
+      "ann_vol_pct": 27.5,
+      "stop_pct": 8.65,
+      "turnover_20d_cr": 23.3
+    },
+    "AXISBANK": {
+      "sector": "Financial Services",
+      "close": 1405.4,
+      "confidence": 8.13,
+      "ann_vol_pct": 28.6,
+      "stop_pct": 8.99,
+      "turnover_20d_cr": 1088.3
+    },
+    "AZAD": {
+      "sector": "Capital Goods",
+      "close": 2719.9,
+      "confidence": 9.91,
+      "ann_vol_pct": 39.2,
+      "stop_pct": 12.33,
+      "turnover_20d_cr": 128.4
+    },
+    "BAJAJ-AUTO": {
+      "sector": "Automobile and Auto Components",
+      "close": 10351.0,
+      "confidence": 2.02,
+      "ann_vol_pct": 25.5,
+      "stop_pct": 8.02,
+      "turnover_20d_cr": 462.7
+    },
+    "BAJAJFINSV": {
+      "sector": "Financial Services",
+      "close": 1860.1,
+      "confidence": -0.3,
+      "ann_vol_pct": 25.8,
+      "stop_pct": 8.11,
+      "turnover_20d_cr": 243.0
+    },
+    "BAJAJHLDNG": {
+      "sector": "Financial Services",
+      "close": 11838.0,
+      "confidence": 5.19,
+      "ann_vol_pct": 35.0,
+      "stop_pct": 11.03,
+      "turnover_20d_cr": 88.2
+    },
+    "BAJFINANCE": {
+      "sector": "Financial Services",
+      "close": 1088.0,
+      "confidence": 7.07,
+      "ann_vol_pct": 31.4,
+      "stop_pct": 9.87,
+      "turnover_20d_cr": 808.6
+    },
+    "BALKRISIND": {
+      "sector": "Automobile and Auto Components",
+      "close": 2435.0,
+      "confidence": 3.63,
+      "ann_vol_pct": 29.4,
+      "stop_pct": 9.27,
+      "turnover_20d_cr": 32.5
+    },
+    "BALRAMCHIN": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 650.35,
+      "confidence": 7.77,
+      "ann_vol_pct": 42.1,
+      "stop_pct": 13.26,
+      "turnover_20d_cr": 91.0
+    },
+    "BANDHANBNK": {
+      "sector": "Financial Services",
+      "close": 154.38,
+      "confidence": -6.76,
+      "ann_vol_pct": 35.5,
+      "stop_pct": 11.19,
+      "turnover_20d_cr": 134.1
+    },
+    "BANKBARODA": {
+      "sector": "Financial Services",
+      "close": 303.0,
+      "confidence": 6.18,
+      "ann_vol_pct": 35.7,
+      "stop_pct": 11.26,
+      "turnover_20d_cr": 372.2
+    },
+    "BANKINDIA": {
+      "sector": "Financial Services",
+      "close": 171.99,
+      "confidence": 8.47,
+      "ann_vol_pct": 43.7,
+      "stop_pct": 13.76,
+      "turnover_20d_cr": 252.7
+    },
+    "BATAINDIA": {
+      "sector": "Consumer Durables",
+      "close": 600.4,
+      "confidence": -19.59,
+      "ann_vol_pct": 21.2,
+      "stop_pct": 6.67,
+      "turnover_20d_cr": 8.0
+    },
+    "BBOX": {
+      "sector": "Information Technology",
+      "close": 1101.55,
+      "confidence": 10.39,
+      "ann_vol_pct": 64.3,
+      "stop_pct": 18.0,
+      "turnover_20d_cr": 286.3
+    },
+    "BDL": {
+      "sector": "Capital Goods",
+      "close": 1114.4,
+      "confidence": -10.78,
+      "ann_vol_pct": 32.2,
+      "stop_pct": 10.13,
+      "turnover_20d_cr": 151.5
+    },
+    "BEL": {
+      "sector": "Capital Goods",
+      "close": 419.2,
+      "confidence": 2.3,
+      "ann_vol_pct": 25.2,
+      "stop_pct": 7.92,
+      "turnover_20d_cr": 497.4
+    },
+    "BEML": {
+      "sector": "Capital Goods",
+      "close": 2417.5,
+      "confidence": 10.11,
+      "ann_vol_pct": 50.5,
+      "stop_pct": 15.91,
+      "turnover_20d_cr": 306.1
+    },
+    "BERGEPAINT": {
+      "sector": "Consumer Durables",
+      "close": 443.2,
+      "confidence": -6.94,
+      "ann_vol_pct": 28.7,
+      "stop_pct": 9.06,
+      "turnover_20d_cr": 37.4
+    },
+    "BHARATFORG": {
+      "sector": "Automobile and Auto Components",
+      "close": 1914.4,
+      "confidence": 1.06,
+      "ann_vol_pct": 34.8,
+      "stop_pct": 10.97,
+      "turnover_20d_cr": 333.5
+    },
+    "BHARTIARTL": {
+      "sector": "Telecommunication",
+      "close": 2002.4,
+      "confidence": 7.11,
+      "ann_vol_pct": 24.2,
+      "stop_pct": 7.63,
+      "turnover_20d_cr": 1288.8
+    },
+    "BHARTIHEXA": {
+      "sector": "Telecommunication",
+      "close": 1480.5,
+      "confidence": -1.09,
+      "ann_vol_pct": 29.2,
+      "stop_pct": 9.19,
+      "turnover_20d_cr": 19.9
+    },
+    "BHEL": {
+      "sector": "Capital Goods",
+      "close": 454.75,
+      "confidence": 11.64,
+      "ann_vol_pct": 34.5,
+      "stop_pct": 10.86,
+      "turnover_20d_cr": 367.3
+    },
+    "BIOCON": {
+      "sector": "Healthcare",
+      "close": 435.0,
+      "confidence": 2.08,
+      "ann_vol_pct": 27.1,
+      "stop_pct": 8.55,
+      "turnover_20d_cr": 173.3
+    },
+    "BLS": {
+      "sector": "Consumer Services",
+      "close": 290.2,
+      "confidence": -2.45,
+      "ann_vol_pct": 54.4,
+      "stop_pct": 17.13,
+      "turnover_20d_cr": 163.5
+    },
+    "BLUESTARCO": {
+      "sector": "Consumer Durables",
+      "close": 1780.2,
+      "confidence": 3.22,
+      "ann_vol_pct": 31.5,
+      "stop_pct": 9.91,
+      "turnover_20d_cr": 66.2
+    },
+    "BOSCHLTD": {
+      "sector": "Automobile and Auto Components",
+      "close": 59100.0,
+      "confidence": 19.06,
+      "ann_vol_pct": 29.3,
+      "stop_pct": 9.21,
+      "turnover_20d_cr": 309.8
+    },
+    "BPCL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 297.2,
+      "confidence": -4.31,
+      "ann_vol_pct": 29.0,
+      "stop_pct": 9.13,
+      "turnover_20d_cr": 157.1
+    },
+    "BRIGADE": {
+      "sector": "Realty",
+      "close": 579.35,
+      "confidence": -0.1,
+      "ann_vol_pct": 35.7,
+      "stop_pct": 11.26,
+      "turnover_20d_cr": 42.3
+    },
+    "BRITANNIA": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 4898.2,
+      "confidence": -7.76,
+      "ann_vol_pct": 25.6,
+      "stop_pct": 8.05,
+      "turnover_20d_cr": 199.6
+    },
+    "BSE": {
+      "sector": "Financial Services",
+      "close": 4317.1,
+      "confidence": 10.13,
+      "ann_vol_pct": 44.1,
+      "stop_pct": 13.89,
+      "turnover_20d_cr": 1584.6
+    },
+    "BSOFT": {
+      "sector": "Information Technology",
+      "close": 268.3,
+      "confidence": -9.71,
+      "ann_vol_pct": 40.5,
+      "stop_pct": 12.74,
+      "turnover_20d_cr": 72.0
+    },
+    "CAMS": {
+      "sector": "Financial Services",
+      "close": 745.9,
+      "confidence": -1.04,
+      "ann_vol_pct": 31.6,
+      "stop_pct": 9.96,
+      "turnover_20d_cr": 114.4
+    },
+    "CANBK": {
+      "sector": "Financial Services",
+      "close": 129.55,
+      "confidence": -0.09,
+      "ann_vol_pct": 35.2,
+      "stop_pct": 11.08,
+      "turnover_20d_cr": 362.4
+    },
+    "CANFINHOME": {
+      "sector": "Financial Services",
+      "close": 740.4,
+      "confidence": -6.42,
+      "ann_vol_pct": 28.6,
+      "stop_pct": 9.01,
+      "turnover_20d_cr": 12.9
+    },
+    "CAPLIPOINT": {
+      "sector": "Healthcare",
+      "close": 2042.2,
+      "confidence": -5.67,
+      "ann_vol_pct": 37.4,
+      "stop_pct": 11.79,
+      "turnover_20d_cr": 21.1
+    },
+    "CARBORUNIV": {
+      "sector": "Capital Goods",
+      "close": 1088.8,
+      "confidence": 0.41,
+      "ann_vol_pct": 34.7,
+      "stop_pct": 10.93,
+      "turnover_20d_cr": 122.7
+    },
+    "CARTRADE": {
+      "sector": "Consumer Services",
+      "close": 2600.3,
+      "confidence": 0.47,
+      "ann_vol_pct": 45.7,
+      "stop_pct": 14.4,
+      "turnover_20d_cr": 79.5
+    },
+    "CASTROLIND": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 191.03,
+      "confidence": 2.86,
+      "ann_vol_pct": 18.1,
+      "stop_pct": 5.69,
+      "turnover_20d_cr": 25.1
+    },
+    "CCL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 953.15,
+      "confidence": -7.29,
+      "ann_vol_pct": 27.7,
+      "stop_pct": 8.72,
+      "turnover_20d_cr": 19.6
+    },
+    "CDSL": {
+      "sector": "Financial Services",
+      "close": 1416.3,
+      "confidence": 3.95,
+      "ann_vol_pct": 29.9,
+      "stop_pct": 9.41,
+      "turnover_20d_cr": 271.3
+    },
+    "CEATLTD": {
+      "sector": "Automobile and Auto Components",
+      "close": 3554.8,
+      "confidence": 1.7,
+      "ann_vol_pct": 29.9,
+      "stop_pct": 9.41,
+      "turnover_20d_cr": 33.5
+    },
+    "CEMPRO": {
+      "sector": "Construction",
+      "close": 1392.8,
+      "confidence": 10.6,
+      "ann_vol_pct": 43.4,
+      "stop_pct": 13.67,
+      "turnover_20d_cr": 34.2
+    },
+    "CENTRALBK": {
+      "sector": "Financial Services",
+      "close": 33.38,
+      "confidence": -0.38,
+      "ann_vol_pct": 38.7,
+      "stop_pct": 12.19,
+      "turnover_20d_cr": 56.6
+    },
+    "CESC": {
+      "sector": "Power",
+      "close": 133.1,
+      "confidence": -18.35,
+      "ann_vol_pct": 25.8,
+      "stop_pct": 8.13,
+      "turnover_20d_cr": 33.0
+    },
+    "CGCL": {
+      "sector": "Financial Services",
+      "close": 257.74,
+      "confidence": 6.69,
+      "ann_vol_pct": 39.1,
+      "stop_pct": 12.32,
+      "turnover_20d_cr": 155.8
+    },
+    "CGPOWER": {
+      "sector": "Capital Goods",
+      "close": 802.0,
+      "confidence": -1.8,
+      "ann_vol_pct": 33.6,
+      "stop_pct": 10.6,
+      "turnover_20d_cr": 244.9
+    },
+    "CHAMBLFERT": {
+      "sector": "Chemicals",
+      "close": 338.8,
+      "confidence": -17.9,
+      "ann_vol_pct": 27.7,
+      "stop_pct": 8.72,
+      "turnover_20d_cr": 17.8
+    },
+    "CHENNPETRO": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1155.2,
+      "confidence": 3.11,
+      "ann_vol_pct": 41.9,
+      "stop_pct": 13.2,
+      "turnover_20d_cr": 98.3
+    },
+    "CHOICEIN": {
+      "sector": "Financial Services",
+      "close": 390.75,
+      "confidence": 4.4,
+      "ann_vol_pct": 22.0,
+      "stop_pct": 6.93,
+      "turnover_20d_cr": 69.4
+    },
+    "CHOLAFIN": {
+      "sector": "Financial Services",
+      "close": 1760.6,
+      "confidence": 4.16,
+      "ann_vol_pct": 29.9,
+      "stop_pct": 9.41,
+      "turnover_20d_cr": 275.3
+    },
+    "CHOLAHLDNG": {
+      "sector": "Financial Services",
+      "close": 1427.5,
+      "confidence": -9.07,
+      "ann_vol_pct": 29.5,
+      "stop_pct": 9.3,
+      "turnover_20d_cr": 15.9
+    },
+    "CIEINDIA": {
+      "sector": "Automobile and Auto Components",
+      "close": 392.8,
+      "confidence": -6.85,
+      "ann_vol_pct": 28.4,
+      "stop_pct": 8.96,
+      "turnover_20d_cr": 11.4
+    },
+    "CIPLA": {
+      "sector": "Healthcare",
+      "close": 1589.5,
+      "confidence": 6.74,
+      "ann_vol_pct": 22.8,
+      "stop_pct": 7.19,
+      "turnover_20d_cr": 301.4
+    },
+    "CLEAN": {
+      "sector": "Chemicals",
+      "close": 631.4,
+      "confidence": -16.22,
+      "ann_vol_pct": 30.3,
+      "stop_pct": 9.54,
+      "turnover_20d_cr": 11.0
+    },
+    "COALINDIA": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 388.15,
+      "confidence": -8.03,
+      "ann_vol_pct": 21.1,
+      "stop_pct": 6.66,
+      "turnover_20d_cr": 308.3
+    },
+    "COCHINSHIP": {
+      "sector": "Capital Goods",
+      "close": 1094.5,
+      "confidence": -18.87,
+      "ann_vol_pct": 31.4,
+      "stop_pct": 9.9,
+      "turnover_20d_cr": 110.8
+    },
+    "COFORGE": {
+      "sector": "Information Technology",
+      "close": 2330.0,
+      "confidence": 16.55,
+      "ann_vol_pct": 35.2,
+      "stop_pct": 11.07,
+      "turnover_20d_cr": 1007.2
+    },
+    "COHANCE": {
+      "sector": "Healthcare",
+      "close": 565.05,
+      "confidence": 6.6,
+      "ann_vol_pct": 45.0,
+      "stop_pct": 14.18,
+      "turnover_20d_cr": 159.4
+    },
+    "COLPAL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1715.0,
+      "confidence": -12.8,
+      "ann_vol_pct": 26.1,
+      "stop_pct": 8.22,
+      "turnover_20d_cr": 61.5
+    },
+    "CONCOR": {
+      "sector": "Services",
+      "close": 402.35,
+      "confidence": -15.28,
+      "ann_vol_pct": 23.8,
+      "stop_pct": 7.5,
+      "turnover_20d_cr": 67.2
+    },
+    "CONCORDBIO": {
+      "sector": "Healthcare",
+      "close": 590.1,
+      "confidence": -8.31,
+      "ann_vol_pct": 40.4,
+      "stop_pct": 12.73,
+      "turnover_20d_cr": 21.8
+    },
+    "COROMANDEL": {
+      "sector": "Chemicals",
+      "close": 2120.0,
+      "confidence": 0.51,
+      "ann_vol_pct": 30.2,
+      "stop_pct": 9.51,
+      "turnover_20d_cr": 51.7
+    },
+    "CRAFTSMAN": {
+      "sector": "Automobile and Auto Components",
+      "close": 13348.0,
+      "confidence": 19.09,
+      "ann_vol_pct": 36.2,
+      "stop_pct": 11.4,
+      "turnover_20d_cr": 61.6
+    },
+    "CREDITACC": {
+      "sector": "Financial Services",
+      "close": 928.9,
+      "confidence": -18.02,
+      "ann_vol_pct": 36.8,
+      "stop_pct": 11.6,
+      "turnover_20d_cr": 59.2
+    },
+    "CRISIL": {
+      "sector": "Financial Services",
+      "close": 4008.2,
+      "confidence": -7.38,
+      "ann_vol_pct": 24.2,
+      "stop_pct": 7.62,
+      "turnover_20d_cr": 35.6
+    },
+    "CROMPTON": {
+      "sector": "Consumer Durables",
+      "close": 217.32,
+      "confidence": -11.22,
+      "ann_vol_pct": 40.8,
+      "stop_pct": 12.85,
+      "turnover_20d_cr": 182.6
+    },
+    "CUB": {
+      "sector": "Financial Services",
+      "close": 209.0,
+      "confidence": 2.57,
+      "ann_vol_pct": 45.8,
+      "stop_pct": 14.43,
+      "turnover_20d_cr": 160.8
+    },
+    "CUMMINSIND": {
+      "sector": "Capital Goods",
+      "close": 4251.4,
+      "confidence": -11.26,
+      "ann_vol_pct": 32.3,
+      "stop_pct": 10.18,
+      "turnover_20d_cr": 228.8
+    },
+    "CUPID": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 442.85,
+      "confidence": 20.0,
+      "ann_vol_pct": 50.9,
+      "stop_pct": 16.03,
+      "turnover_20d_cr": 657.7
+    },
+    "CYIENT": {
+      "sector": "Information Technology",
+      "close": 1471.3,
+      "confidence": 13.98,
+      "ann_vol_pct": 41.7,
+      "stop_pct": 13.14,
+      "turnover_20d_cr": 118.2
+    },
+    "DABUR": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 394.05,
+      "confidence": -7.43,
+      "ann_vol_pct": 27.5,
+      "stop_pct": 8.67,
+      "turnover_20d_cr": 125.2
+    },
+    "DALBHARAT": {
+      "sector": "Construction Materials",
+      "close": 1303.8,
+      "confidence": -19.01,
+      "ann_vol_pct": 29.6,
+      "stop_pct": 9.32,
+      "turnover_20d_cr": 34.3
+    },
+    "DATAPATTNS": {
+      "sector": "Capital Goods",
+      "close": 5095.0,
+      "confidence": 7.87,
+      "ann_vol_pct": 53.4,
+      "stop_pct": 16.81,
+      "turnover_20d_cr": 590.6
+    },
+    "DEEPAKFERT": {
+      "sector": "Chemicals",
+      "close": 1420.7,
+      "confidence": 2.6,
+      "ann_vol_pct": 40.5,
+      "stop_pct": 12.76,
+      "turnover_20d_cr": 40.9
+    },
+    "DEEPAKNTR": {
+      "sector": "Chemicals",
+      "close": 1646.6,
+      "confidence": -1.8,
+      "ann_vol_pct": 28.2,
+      "stop_pct": 8.88,
+      "turnover_20d_cr": 26.1
+    },
+    "DELHIVERY": {
+      "sector": "Services",
+      "close": 472.7,
+      "confidence": 4.21,
+      "ann_vol_pct": 26.2,
+      "stop_pct": 8.27,
+      "turnover_20d_cr": 140.0
+    },
+    "DEVYANI": {
+      "sector": "Consumer Services",
+      "close": 127.92,
+      "confidence": -0.11,
+      "ann_vol_pct": 35.8,
+      "stop_pct": 11.27,
+      "turnover_20d_cr": 25.0
+    },
+    "DIVISLAB": {
+      "sector": "Healthcare",
+      "close": 12655.0,
+      "confidence": 20.0,
+      "ann_vol_pct": 30.5,
+      "stop_pct": 9.6,
+      "turnover_20d_cr": 736.1
+    },
+    "DIXON": {
+      "sector": "Consumer Durables",
+      "close": 12942.0,
+      "confidence": 0.14,
+      "ann_vol_pct": 40.6,
+      "stop_pct": 12.8,
+      "turnover_20d_cr": 488.7
+    },
+    "DLF": {
+      "sector": "Realty",
+      "close": 793.0,
+      "confidence": 14.25,
+      "ann_vol_pct": 28.2,
+      "stop_pct": 8.87,
+      "turnover_20d_cr": 226.8
+    },
+    "DMART": {
+      "sector": "Consumer Services",
+      "close": 3553.0,
+      "confidence": -9.54,
+      "ann_vol_pct": 26.6,
+      "stop_pct": 8.38,
+      "turnover_20d_cr": 138.7
+    },
+    "DOMS": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 2518.4,
+      "confidence": 1.08,
+      "ann_vol_pct": 37.1,
+      "stop_pct": 11.7,
+      "turnover_20d_cr": 14.8
+    },
+    "DRREDDY": {
+      "sector": "Healthcare",
+      "close": 1385.7,
+      "confidence": 9.97,
+      "ann_vol_pct": 25.3,
+      "stop_pct": 7.98,
+      "turnover_20d_cr": 303.4
+    },
+    "ECLERX": {
+      "sector": "Services",
+      "close": 1556.6,
+      "confidence": -8.39,
+      "ann_vol_pct": 37.8,
+      "stop_pct": 11.91,
+      "turnover_20d_cr": 24.8
+    },
+    "EICHERMOT": {
+      "sector": "Automobile and Auto Components",
+      "close": 8411.0,
+      "confidence": 10.08,
+      "ann_vol_pct": 23.9,
+      "stop_pct": 7.52,
+      "turnover_20d_cr": 424.7
+    },
+    "EIDPARRY": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 637.95,
+      "confidence": -17.76,
+      "ann_vol_pct": 25.3,
+      "stop_pct": 7.98,
+      "turnover_20d_cr": 14.7
+    },
+    "EIHOTEL": {
+      "sector": "Consumer Services",
+      "close": 362.85,
+      "confidence": 5.79,
+      "ann_vol_pct": 33.5,
+      "stop_pct": 10.55,
+      "turnover_20d_cr": 39.5
+    },
+    "ELECON": {
+      "sector": "Capital Goods",
+      "close": 426.05,
+      "confidence": -4.59,
+      "ann_vol_pct": 40.0,
+      "stop_pct": 12.61,
+      "turnover_20d_cr": 24.6
+    },
+    "ELGIEQUIP": {
+      "sector": "Capital Goods",
+      "close": 568.1,
+      "confidence": 0.99,
+      "ann_vol_pct": 31.1,
+      "stop_pct": 9.81,
+      "turnover_20d_cr": 14.0
+    },
+    "EMAMILTD": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 404.2,
+      "confidence": -4.05,
+      "ann_vol_pct": 25.9,
+      "stop_pct": 8.15,
+      "turnover_20d_cr": 17.9
+    },
+    "EMCURE": {
+      "sector": "Healthcare",
+      "close": 2324.8,
+      "confidence": 16.4,
+      "ann_vol_pct": 36.5,
+      "stop_pct": 11.51,
+      "turnover_20d_cr": 145.3
+    },
+    "ENDURANCE": {
+      "sector": "Automobile and Auto Components",
+      "close": 2925.3,
+      "confidence": 3.16,
+      "ann_vol_pct": 38.5,
+      "stop_pct": 12.12,
+      "turnover_20d_cr": 91.0
+    },
+    "ENGINERSIN": {
+      "sector": "Construction",
+      "close": 303.4,
+      "confidence": 12.49,
+      "ann_vol_pct": 41.5,
+      "stop_pct": 13.06,
+      "turnover_20d_cr": 89.2
+    },
+    "ESCORTS": {
+      "sector": "Capital Goods",
+      "close": 2388.6,
+      "confidence": -15.0,
+      "ann_vol_pct": 33.4,
+      "stop_pct": 10.52,
+      "turnover_20d_cr": 30.3
+    },
+    "ETERNAL": {
+      "sector": "Consumer Services",
+      "close": 410.25,
+      "confidence": 17.31,
+      "ann_vol_pct": 34.9,
+      "stop_pct": 11.01,
+      "turnover_20d_cr": 884.8
+    },
+    "EXIDEIND": {
+      "sector": "Automobile and Auto Components",
+      "close": 401.8,
+      "confidence": -0.36,
+      "ann_vol_pct": 32.6,
+      "stop_pct": 10.26,
+      "turnover_20d_cr": 63.1
+    },
+    "FACT": {
+      "sector": "Chemicals",
+      "close": 815.65,
+      "confidence": -2.9,
+      "ann_vol_pct": 42.1,
+      "stop_pct": 13.27,
+      "turnover_20d_cr": 30.2
+    },
+    "FEDERALBNK": {
+      "sector": "Financial Services",
+      "close": 343.0,
+      "confidence": 10.22,
+      "ann_vol_pct": 30.1,
+      "stop_pct": 9.49,
+      "turnover_20d_cr": 312.3
+    },
+    "FINCABLES": {
+      "sector": "Capital Goods",
+      "close": 1079.0,
+      "confidence": 2.44,
+      "ann_vol_pct": 46.9,
+      "stop_pct": 14.76,
+      "turnover_20d_cr": 69.5
+    },
+    "FIVESTAR": {
+      "sector": "Financial Services",
+      "close": 344.7,
+      "confidence": -18.81,
+      "ann_vol_pct": 35.8,
+      "stop_pct": 11.27,
+      "turnover_20d_cr": 35.5
+    },
+    "FLUOROCHEM": {
+      "sector": "Chemicals",
+      "close": 5607.5,
+      "confidence": 17.54,
+      "ann_vol_pct": 34.3,
+      "stop_pct": 10.8,
+      "turnover_20d_cr": 88.1
+    },
+    "FORCEMOT": {
+      "sector": "Automobile and Auto Components",
+      "close": 25305.0,
+      "confidence": 13.57,
+      "ann_vol_pct": 38.9,
+      "stop_pct": 12.25,
+      "turnover_20d_cr": 321.3
+    },
+    "FORTIS": {
+      "sector": "Healthcare",
+      "close": 909.55,
+      "confidence": -1.23,
+      "ann_vol_pct": 35.5,
+      "stop_pct": 11.17,
+      "turnover_20d_cr": 165.0
+    },
+    "FSL": {
+      "sector": "Services",
+      "close": 295.95,
+      "confidence": 3.5,
+      "ann_vol_pct": 36.7,
+      "stop_pct": 11.55,
+      "turnover_20d_cr": 38.2
+    },
+    "GABRIEL": {
+      "sector": "Automobile and Auto Components",
+      "close": 1520.7,
+      "confidence": 10.65,
+      "ann_vol_pct": 46.5,
+      "stop_pct": 14.66,
+      "turnover_20d_cr": 38.2
+    },
+    "GAIL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 189.53,
+      "confidence": 7.75,
+      "ann_vol_pct": 33.6,
+      "stop_pct": 10.58,
+      "turnover_20d_cr": 254.9
+    },
+    "GALLANTT": {
+      "sector": "Capital Goods",
+      "close": 536.75,
+      "confidence": -8.26,
+      "ann_vol_pct": 40.2,
+      "stop_pct": 12.66,
+      "turnover_20d_cr": 9.5
+    },
+    "GESHIP": {
+      "sector": "Services",
+      "close": 1545.0,
+      "confidence": 8.3,
+      "ann_vol_pct": 42.6,
+      "stop_pct": 13.41,
+      "turnover_20d_cr": 86.6
+    },
+    "GICRE": {
+      "sector": "Financial Services",
+      "close": 330.2,
+      "confidence": -6.05,
+      "ann_vol_pct": 26.9,
+      "stop_pct": 8.46,
+      "turnover_20d_cr": 18.0
+    },
+    "GILLETTE": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 7503.0,
+      "confidence": -4.82,
+      "ann_vol_pct": 20.3,
+      "stop_pct": 6.4,
+      "turnover_20d_cr": 12.3
+    },
+    "GLAND": {
+      "sector": "Healthcare",
+      "close": 3349.5,
+      "confidence": 20.0,
+      "ann_vol_pct": 30.3,
+      "stop_pct": 9.54,
+      "turnover_20d_cr": 87.0
+    },
+    "GLAXO": {
+      "sector": "Healthcare",
+      "close": 2799.5,
+      "confidence": 7.81,
+      "ann_vol_pct": 27.3,
+      "stop_pct": 8.59,
+      "turnover_20d_cr": 27.5
+    },
+    "GLENMARK": {
+      "sector": "Healthcare",
+      "close": 3246.5,
+      "confidence": 17.45,
+      "ann_vol_pct": 36.2,
+      "stop_pct": 11.39,
+      "turnover_20d_cr": 287.0
+    },
+    "GMDCLTD": {
+      "sector": "Metals & Mining",
+      "close": 432.2,
+      "confidence": -15.1,
+      "ann_vol_pct": 36.2,
+      "stop_pct": 11.39,
+      "turnover_20d_cr": 27.1
+    },
+    "GMRAIRPORT": {
+      "sector": "Services",
+      "close": 93.9,
+      "confidence": -1.54,
+      "ann_vol_pct": 32.6,
+      "stop_pct": 10.28,
+      "turnover_20d_cr": 293.7
+    },
+    "GODFRYPHLP": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1656.0,
+      "confidence": -16.06,
+      "ann_vol_pct": 37.2,
+      "stop_pct": 11.71,
+      "turnover_20d_cr": 88.6
+    },
+    "GODREJCP": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 889.6,
+      "confidence": -10.51,
+      "ann_vol_pct": 26.7,
+      "stop_pct": 8.4,
+      "turnover_20d_cr": 134.4
+    },
+    "GODREJIND": {
+      "sector": "Diversified",
+      "close": 1064.8,
+      "confidence": -2.21,
+      "ann_vol_pct": 38.0,
+      "stop_pct": 11.97,
+      "turnover_20d_cr": 19.9
+    },
+    "GODREJPROP": {
+      "sector": "Realty",
+      "close": 1844.7,
+      "confidence": 0.04,
+      "ann_vol_pct": 36.8,
+      "stop_pct": 11.58,
+      "turnover_20d_cr": 154.4
+    },
+    "GPIL": {
+      "sector": "Capital Goods",
+      "close": 209.17,
+      "confidence": -9.91,
+      "ann_vol_pct": 35.6,
+      "stop_pct": 11.21,
+      "turnover_20d_cr": 16.3
+    },
+    "GRANULES": {
+      "sector": "Healthcare",
+      "close": 872.05,
+      "confidence": 9.28,
+      "ann_vol_pct": 30.9,
+      "stop_pct": 9.74,
+      "turnover_20d_cr": 110.4
+    },
+    "GRAPHITE": {
+      "sector": "Capital Goods",
+      "close": 868.35,
+      "confidence": 10.29,
+      "ann_vol_pct": 45.7,
+      "stop_pct": 14.38,
+      "turnover_20d_cr": 80.2
+    },
+    "GRASIM": {
+      "sector": "Construction Materials",
+      "close": 3136.8,
+      "confidence": 3.61,
+      "ann_vol_pct": 25.1,
+      "stop_pct": 7.9,
+      "turnover_20d_cr": 208.5
+    },
+    "GRAVITA": {
+      "sector": "Metals & Mining",
+      "close": 1387.0,
+      "confidence": -8.96,
+      "ann_vol_pct": 33.8,
+      "stop_pct": 10.66,
+      "turnover_20d_cr": 19.4
+    },
+    "GRSE": {
+      "sector": "Capital Goods",
+      "close": 2160.4,
+      "confidence": -9.25,
+      "ann_vol_pct": 36.3,
+      "stop_pct": 11.43,
+      "turnover_20d_cr": 100.0
+    },
+    "GVT&D": {
+      "sector": "Capital Goods",
+      "close": 4237.0,
+      "confidence": 1.66,
+      "ann_vol_pct": 39.8,
+      "stop_pct": 12.52,
+      "turnover_20d_cr": 304.2
+    },
+    "HAL": {
+      "sector": "Capital Goods",
+      "close": 5561.5,
+      "confidence": 12.89,
+      "ann_vol_pct": 27.1,
+      "stop_pct": 8.55,
+      "turnover_20d_cr": 558.8
+    },
+    "HAVELLS": {
+      "sector": "Consumer Durables",
+      "close": 1073.0,
+      "confidence": -9.4,
+      "ann_vol_pct": 27.3,
+      "stop_pct": 8.61,
+      "turnover_20d_cr": 90.2
+    },
+    "HBLENGINE": {
+      "sector": "Capital Goods",
+      "close": 724.3,
+      "confidence": -1.52,
+      "ann_vol_pct": 38.6,
+      "stop_pct": 12.14,
+      "turnover_20d_cr": 53.0
+    },
+    "HCLTECH": {
+      "sector": "Information Technology",
+      "close": 1446.1,
+      "confidence": 4.74,
+      "ann_vol_pct": 36.1,
+      "stop_pct": 11.37,
+      "turnover_20d_cr": 571.4
+    },
+    "HDFCAMC": {
+      "sector": "Financial Services",
+      "close": 2700.0,
+      "confidence": 3.67,
+      "ann_vol_pct": 28.2,
+      "stop_pct": 8.87,
+      "turnover_20d_cr": 184.1
+    },
+    "HDFCBANK": {
+      "sector": "Financial Services",
+      "close": 876.45,
+      "confidence": 6.11,
+      "ann_vol_pct": 22.3,
+      "stop_pct": 7.02,
+      "turnover_20d_cr": 2893.2
+    },
+    "HDFCLIFE": {
+      "sector": "Financial Services",
+      "close": 596.7,
+      "confidence": -2.27,
+      "ann_vol_pct": 27.6,
+      "stop_pct": 8.7,
+      "turnover_20d_cr": 182.9
+    },
+    "HEGAM": {
+      "sector": "Capital Goods",
+      "close": 362.1,
+      "confidence": -12.24,
+      "ann_vol_pct": 80.6,
+      "stop_pct": 18.0,
+      "turnover_20d_cr": 396.7
+    },
+    "HEROMOTOCO": {
+      "sector": "Automobile and Auto Components",
+      "close": 5338.0,
+      "confidence": 1.7,
+      "ann_vol_pct": 32.4,
+      "stop_pct": 10.22,
+      "turnover_20d_cr": 459.4
+    },
+    "HFCL": {
+      "sector": "Telecommunication",
+      "close": 180.08,
+      "confidence": 3.59,
+      "ann_vol_pct": 51.3,
+      "stop_pct": 16.15,
+      "turnover_20d_cr": 211.0
+    },
+    "HINDALCO": {
+      "sector": "Metals & Mining",
+      "close": 925.6,
+      "confidence": -2.46,
+      "ann_vol_pct": 27.4,
+      "stop_pct": 8.64,
+      "turnover_20d_cr": 639.2
+    },
+    "HINDCOPPER": {
+      "sector": "Metals & Mining",
+      "close": 383.95,
+      "confidence": -12.42,
+      "ann_vol_pct": 35.0,
+      "stop_pct": 11.01,
+      "turnover_20d_cr": 146.5
+    },
+    "HINDPETRO": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 393.0,
+      "confidence": -0.66,
+      "ann_vol_pct": 30.1,
+      "stop_pct": 9.5,
+      "turnover_20d_cr": 168.7
+    },
+    "HINDUNILVR": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 2177.6,
+      "confidence": 0.23,
+      "ann_vol_pct": 23.0,
+      "stop_pct": 7.24,
+      "turnover_20d_cr": 486.0
+    },
+    "HINDZINC": {
+      "sector": "Metals & Mining",
+      "close": 546.8,
+      "confidence": -2.9,
+      "ann_vol_pct": 30.4,
+      "stop_pct": 9.59,
+      "turnover_20d_cr": 205.6
+    },
+    "HOMEFIRST": {
+      "sector": "Financial Services",
+      "close": 913.6,
+      "confidence": -13.87,
+      "ann_vol_pct": 28.5,
+      "stop_pct": 8.99,
+      "turnover_20d_cr": 26.8
+    },
+    "HONASA": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 572.3,
+      "confidence": 17.27,
+      "ann_vol_pct": 39.9,
+      "stop_pct": 12.58,
+      "turnover_20d_cr": 133.1
+    },
+    "HONAUT": {
+      "sector": "Capital Goods",
+      "close": 28880.0,
+      "confidence": -16.46,
+      "ann_vol_pct": 22.8,
+      "stop_pct": 7.17,
+      "turnover_20d_cr": 8.2
+    },
+    "HSCL": {
+      "sector": "Chemicals",
+      "close": 571.35,
+      "confidence": -3.43,
+      "ann_vol_pct": 45.8,
+      "stop_pct": 14.44,
+      "turnover_20d_cr": 183.4
+    },
+    "HUDCO": {
+      "sector": "Financial Services",
+      "close": 152.17,
+      "confidence": -16.43,
+      "ann_vol_pct": 32.8,
+      "stop_pct": 10.32,
+      "turnover_20d_cr": 43.7
+    },
+    "ICICIBANK": {
+      "sector": "Financial Services",
+      "close": 1636.3,
+      "confidence": 13.96,
+      "ann_vol_pct": 28.4,
+      "stop_pct": 8.94,
+      "turnover_20d_cr": 2227.4
+    },
+    "ICICIGI": {
+      "sector": "Financial Services",
+      "close": 1650.0,
+      "confidence": -3.44,
+      "ann_vol_pct": 22.7,
+      "stop_pct": 7.14,
+      "turnover_20d_cr": 113.3
+    },
+    "ICICILIFE": {
+      "sector": "Financial Services",
+      "close": 451.9,
+      "confidence": -11.19,
+      "ann_vol_pct": 28.7,
+      "stop_pct": 9.03,
+      "turnover_20d_cr": 53.1
+    },
+    "IDBI": {
+      "sector": "Financial Services",
+      "close": 74.83,
+      "confidence": -9.34,
+      "ann_vol_pct": 29.7,
+      "stop_pct": 9.34,
+      "turnover_20d_cr": 27.4
+    },
+    "IDEA": {
+      "sector": "Telecommunication",
+      "close": 11.05,
+      "confidence": -5.11,
+      "ann_vol_pct": 39.9,
+      "stop_pct": 12.56,
+      "turnover_20d_cr": 344.6
+    },
+    "IDFCFIRSTB": {
+      "sector": "Financial Services",
+      "close": 81.47,
+      "confidence": 4.42,
+      "ann_vol_pct": 31.7,
+      "stop_pct": 9.97,
+      "turnover_20d_cr": 209.9
+    },
+    "IEX": {
+      "sector": "Financial Services",
+      "close": 110.08,
+      "confidence": -9.6,
+      "ann_vol_pct": 29.6,
+      "stop_pct": 9.32,
+      "turnover_20d_cr": 48.8
+    },
+    "IFCI": {
+      "sector": "Financial Services",
+      "close": 53.19,
+      "confidence": -11.77,
+      "ann_vol_pct": 43.7,
+      "stop_pct": 13.77,
+      "turnover_20d_cr": 70.7
+    },
+    "IGL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 145.64,
+      "confidence": -8.16,
+      "ann_vol_pct": 27.0,
+      "stop_pct": 8.52,
+      "turnover_20d_cr": 18.9
+    },
+    "IIFL": {
+      "sector": "Financial Services",
+      "close": 523.15,
+      "confidence": 0.06,
+      "ann_vol_pct": 40.9,
+      "stop_pct": 12.89,
+      "turnover_20d_cr": 217.2
+    },
+    "INDHOTEL": {
+      "sector": "Consumer Services",
+      "close": 904.7,
+      "confidence": 16.88,
+      "ann_vol_pct": 26.9,
+      "stop_pct": 8.48,
+      "turnover_20d_cr": 308.4
+    },
+    "INDIACEM": {
+      "sector": "Construction Materials",
+      "close": 266.95,
+      "confidence": -16.2,
+      "ann_vol_pct": 37.9,
+      "stop_pct": 11.92,
+      "turnover_20d_cr": 18.2
+    },
+    "INDIAMART": {
+      "sector": "Consumer Services",
+      "close": 1513.8,
+      "confidence": -18.27,
+      "ann_vol_pct": 28.7,
+      "stop_pct": 9.04,
+      "turnover_20d_cr": 10.7
+    },
+    "INDIANB": {
+      "sector": "Financial Services",
+      "close": 927.35,
+      "confidence": 6.98,
+      "ann_vol_pct": 32.2,
+      "stop_pct": 10.13,
+      "turnover_20d_cr": 153.9
+    },
+    "INDIGO": {
+      "sector": "Services",
+      "close": 5582.0,
+      "confidence": 9.51,
+      "ann_vol_pct": 29.9,
+      "stop_pct": 9.41,
+      "turnover_20d_cr": 454.6
+    },
+    "INDUSINDBK": {
+      "sector": "Financial Services",
+      "close": 1015.45,
+      "confidence": 3.49,
+      "ann_vol_pct": 37.5,
+      "stop_pct": 11.8,
+      "turnover_20d_cr": 370.7
+    },
+    "INDUSTOWER": {
+      "sector": "Telecommunication",
+      "close": 368.7,
+      "confidence": -4.34,
+      "ann_vol_pct": 26.7,
+      "stop_pct": 8.4,
+      "turnover_20d_cr": 108.4
+    },
+    "INFY": {
+      "sector": "Information Technology",
+      "close": 1098.9,
+      "confidence": -5.49,
+      "ann_vol_pct": 32.3,
+      "stop_pct": 10.17,
+      "turnover_20d_cr": 1462.3
+    },
+    "INOXINDIA": {
+      "sector": "Capital Goods",
+      "close": 2675.4,
+      "confidence": 14.98,
+      "ann_vol_pct": 51.6,
+      "stop_pct": 16.24,
+      "turnover_20d_cr": 116.5
+    },
+    "INOXWIND": {
+      "sector": "Capital Goods",
+      "close": 49.0,
+      "confidence": -20.0,
+      "ann_vol_pct": 40.9,
+      "stop_pct": 12.89,
+      "turnover_20d_cr": 76.7
+    },
+    "INTELLECT": {
+      "sector": "Information Technology",
+      "close": 513.2,
+      "confidence": -15.4,
+      "ann_vol_pct": 52.6,
+      "stop_pct": 16.57,
+      "turnover_20d_cr": 110.4
+    },
+    "IOB": {
+      "sector": "Financial Services",
+      "close": 29.35,
+      "confidence": -8.24,
+      "ann_vol_pct": 32.3,
+      "stop_pct": 10.16,
+      "turnover_20d_cr": 22.7
+    },
+    "IOC": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 145.0,
+      "confidence": -0.34,
+      "ann_vol_pct": 26.5,
+      "stop_pct": 8.36,
+      "turnover_20d_cr": 161.7
+    },
+    "IPCALAB": {
+      "sector": "Healthcare",
+      "close": 1873.1,
+      "confidence": 7.74,
+      "ann_vol_pct": 30.7,
+      "stop_pct": 9.67,
+      "turnover_20d_cr": 65.3
+    },
+    "IRB": {
+      "sector": "Construction",
+      "close": 16.13,
+      "confidence": -12.74,
+      "ann_vol_pct": 34.3,
+      "stop_pct": 10.8,
+      "turnover_20d_cr": 15.5
+    },
+    "IRCON": {
+      "sector": "Construction",
+      "close": 107.79,
+      "confidence": -14.98,
+      "ann_vol_pct": 35.2,
+      "stop_pct": 11.1,
+      "turnover_20d_cr": 29.8
+    },
+    "IRCTC": {
+      "sector": "Consumer Services",
+      "close": 437.85,
+      "confidence": -17.35,
+      "ann_vol_pct": 23.3,
+      "stop_pct": 7.33,
+      "turnover_20d_cr": 35.8
+    },
+    "IREDA": {
+      "sector": "Financial Services",
+      "close": 113.43,
+      "confidence": -2.76,
+      "ann_vol_pct": 41.1,
+      "stop_pct": 12.94,
+      "turnover_20d_cr": 97.7
+    },
+    "IRFC": {
+      "sector": "Financial Services",
+      "close": 76.7,
+      "confidence": -15.46,
+      "ann_vol_pct": 28.9,
+      "stop_pct": 9.09,
+      "turnover_20d_cr": 76.5
+    },
+    "ITC": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 305.0,
+      "confidence": -1.5,
+      "ann_vol_pct": 22.2,
+      "stop_pct": 7.0,
+      "turnover_20d_cr": 512.8
+    },
+    "ITI": {
+      "sector": "Telecommunication",
+      "close": 247.0,
+      "confidence": -4.57,
+      "ann_vol_pct": 52.3,
+      "stop_pct": 16.47,
+      "turnover_20d_cr": 99.2
+    },
+    "J&KBANK": {
+      "sector": "Financial Services",
+      "close": 140.64,
+      "confidence": 1.15,
+      "ann_vol_pct": 46.6,
+      "stop_pct": 14.69,
+      "turnover_20d_cr": 62.2
+    },
+    "JBMA": {
+      "sector": "Automobile and Auto Components",
+      "close": 429.2,
+      "confidence": -19.64,
+      "ann_vol_pct": 31.0,
+      "stop_pct": 9.76,
+      "turnover_20d_cr": 11.9
+    },
+    "JINDALSAW": {
+      "sector": "Capital Goods",
+      "close": 229.65,
+      "confidence": -1.37,
+      "ann_vol_pct": 39.6,
+      "stop_pct": 12.46,
+      "turnover_20d_cr": 14.5
+    },
+    "JINDALSTEL": {
+      "sector": "Metals & Mining",
+      "close": 1099.3,
+      "confidence": 0.9,
+      "ann_vol_pct": 31.0,
+      "stop_pct": 9.76,
+      "turnover_20d_cr": 88.7
+    },
+    "JIOFIN": {
+      "sector": "Financial Services",
+      "close": 210.12,
+      "confidence": -12.95,
+      "ann_vol_pct": 23.6,
+      "stop_pct": 7.42,
+      "turnover_20d_cr": 217.9
+    },
+    "JKCEMENT": {
+      "sector": "Construction Materials",
+      "close": 5027.5,
+      "confidence": -2.77,
+      "ann_vol_pct": 26.7,
+      "stop_pct": 8.41,
+      "turnover_20d_cr": 21.0
+    },
+    "JKTYRE": {
+      "sector": "Automobile and Auto Components",
+      "close": 350.85,
+      "confidence": -6.37,
+      "ann_vol_pct": 36.5,
+      "stop_pct": 11.49,
+      "turnover_20d_cr": 19.2
+    },
+    "JMFINANCIL": {
+      "sector": "Financial Services",
+      "close": 108.2,
+      "confidence": -12.29,
+      "ann_vol_pct": 28.5,
+      "stop_pct": 8.98,
+      "turnover_20d_cr": 19.9
+    },
+    "JPPOWER": {
+      "sector": "Power",
+      "close": 11.69,
+      "confidence": -18.21,
+      "ann_vol_pct": 38.5,
+      "stop_pct": 12.13,
+      "turnover_20d_cr": 32.2
+    },
+    "JSL": {
+      "sector": "Metals & Mining",
+      "close": 707.35,
+      "confidence": -2.16,
+      "ann_vol_pct": 32.6,
+      "stop_pct": 10.27,
+      "turnover_20d_cr": 25.2
+    },
+    "JSWENERGY": {
+      "sector": "Power",
+      "close": 494.8,
+      "confidence": -3.55,
+      "ann_vol_pct": 32.7,
+      "stop_pct": 10.31,
+      "turnover_20d_cr": 135.5
+    },
+    "JSWINFRA": {
+      "sector": "Services",
+      "close": 335.15,
+      "confidence": 6.51,
+      "ann_vol_pct": 35.2,
+      "stop_pct": 11.08,
+      "turnover_20d_cr": 101.1
+    },
+    "JSWSTEEL": {
+      "sector": "Metals & Mining",
+      "close": 1325.4,
+      "confidence": 6.8,
+      "ann_vol_pct": 25.9,
+      "stop_pct": 8.16,
+      "turnover_20d_cr": 263.4
+    },
+    "JUBLFOOD": {
+      "sector": "Consumer Services",
+      "close": 429.4,
+      "confidence": -8.79,
+      "ann_vol_pct": 31.7,
+      "stop_pct": 10.0,
+      "turnover_20d_cr": 71.9
+    },
+    "JUBLINGREA": {
+      "sector": "Chemicals",
+      "close": 576.7,
+      "confidence": -9.14,
+      "ann_vol_pct": 33.1,
+      "stop_pct": 10.44,
+      "turnover_20d_cr": 13.9
+    },
+    "JWL": {
+      "sector": "Capital Goods",
+      "close": 198.86,
+      "confidence": -11.82,
+      "ann_vol_pct": 59.7,
+      "stop_pct": 18.0,
+      "turnover_20d_cr": 261.5
+    },
+    "JYOTICNC": {
+      "sector": "Capital Goods",
+      "close": 1179.2,
+      "confidence": 13.84,
+      "ann_vol_pct": 42.4,
+      "stop_pct": 13.35,
+      "turnover_20d_cr": 65.7
+    },
+    "KAJARIACER": {
+      "sector": "Consumer Durables",
+      "close": 1122.3,
+      "confidence": 1.85,
+      "ann_vol_pct": 25.0,
+      "stop_pct": 7.89,
+      "turnover_20d_cr": 32.0
+    },
+    "KALYANKJIL": {
+      "sector": "Consumer Durables",
+      "close": 725.8,
+      "confidence": 16.23,
+      "ann_vol_pct": 44.2,
+      "stop_pct": 13.92,
+      "turnover_20d_cr": 745.5
+    },
+    "KARURVYSYA": {
+      "sector": "Financial Services",
+      "close": 331.4,
+      "confidence": 8.23,
+      "ann_vol_pct": 39.8,
+      "stop_pct": 12.54,
+      "turnover_20d_cr": 196.4
+    },
+    "KAYNES": {
+      "sector": "Capital Goods",
+      "close": 2624.9,
+      "confidence": -16.03,
+      "ann_vol_pct": 48.1,
+      "stop_pct": 15.16,
+      "turnover_20d_cr": 297.9
+    },
+    "KEC": {
+      "sector": "Construction",
+      "close": 296.85,
+      "confidence": -20.0,
+      "ann_vol_pct": 41.1,
+      "stop_pct": 12.94,
+      "turnover_20d_cr": 126.0
+    },
+    "KEI": {
+      "sector": "Capital Goods",
+      "close": 3641.6,
+      "confidence": -15.83,
+      "ann_vol_pct": 35.4,
+      "stop_pct": 11.15,
+      "turnover_20d_cr": 185.8
+    },
+    "KFINTECH": {
+      "sector": "Financial Services",
+      "close": 1015.0,
+      "confidence": 3.25,
+      "ann_vol_pct": 35.6,
+      "stop_pct": 11.23,
+      "turnover_20d_cr": 108.7
+    },
+    "KIMS": {
+      "sector": "Healthcare",
+      "close": 763.0,
+      "confidence": 3.16,
+      "ann_vol_pct": 25.8,
+      "stop_pct": 8.11,
+      "turnover_20d_cr": 23.8
+    },
+    "KIRLOSBROS": {
+      "sector": "Capital Goods",
+      "close": 1672.8,
+      "confidence": -4.38,
+      "ann_vol_pct": 42.6,
+      "stop_pct": 13.43,
+      "turnover_20d_cr": 9.1
+    },
+    "KIRLOSENG": {
+      "sector": "Capital Goods",
+      "close": 1644.8,
+      "confidence": -3.52,
+      "ann_vol_pct": 48.9,
+      "stop_pct": 15.42,
+      "turnover_20d_cr": 73.8
+    },
+    "KOTAKBANK": {
+      "sector": "Financial Services",
+      "close": 520.85,
+      "confidence": 17.87,
+      "ann_vol_pct": 22.9,
+      "stop_pct": 7.21,
+      "turnover_20d_cr": 775.3
+    },
+    "KPIL": {
+      "sector": "Construction",
+      "close": 1340.9,
+      "confidence": 2.46,
+      "ann_vol_pct": 25.0,
+      "stop_pct": 7.87,
+      "turnover_20d_cr": 17.3
+    },
+    "KPITTECH": {
+      "sector": "Information Technology",
+      "close": 567.6,
+      "confidence": -15.63,
+      "ann_vol_pct": 43.0,
+      "stop_pct": 13.55,
+      "turnover_20d_cr": 135.5
+    },
+    "KPRMILL": {
+      "sector": "Textiles",
+      "close": 1258.9,
+      "confidence": 11.78,
+      "ann_vol_pct": 27.3,
+      "stop_pct": 8.61,
+      "turnover_20d_cr": 57.6
+    },
+    "KSB": {
+      "sector": "Capital Goods",
+      "close": 621.45,
+      "confidence": -17.98,
+      "ann_vol_pct": 27.1,
+      "stop_pct": 8.53,
+      "turnover_20d_cr": 8.3
+    },
+    "LALPATHLAB": {
+      "sector": "Healthcare",
+      "close": 1985.9,
+      "confidence": 15.43,
+      "ann_vol_pct": 24.7,
+      "stop_pct": 7.78,
+      "turnover_20d_cr": 77.0
+    },
+    "LAURUSLABS": {
+      "sector": "Healthcare",
+      "close": 2719.7,
+      "confidence": 20.0,
+      "ann_vol_pct": 41.5,
+      "stop_pct": 13.07,
+      "turnover_20d_cr": 584.5
+    },
+    "LEMONTREE": {
+      "sector": "Consumer Services",
+      "close": 122.78,
+      "confidence": 1.98,
+      "ann_vol_pct": 26.9,
+      "stop_pct": 8.48,
+      "turnover_20d_cr": 37.3
+    },
+    "LICHSGFIN": {
+      "sector": "Financial Services",
+      "close": 569.9,
+      "confidence": 5.72,
+      "ann_vol_pct": 30.2,
+      "stop_pct": 9.52,
+      "turnover_20d_cr": 173.8
+    },
+    "LICI": {
+      "sector": "Financial Services",
+      "close": 414.6,
+      "confidence": -0.78,
+      "ann_vol_pct": 20.4,
+      "stop_pct": 6.43,
+      "turnover_20d_cr": 579.7
+    },
+    "LINDEINDIA": {
+      "sector": "Chemicals",
+      "close": 6252.0,
+      "confidence": -1.57,
+      "ann_vol_pct": 33.8,
+      "stop_pct": 10.66,
+      "turnover_20d_cr": 20.0
+    },
+    "LLOYDSME": {
+      "sector": "Metals & Mining",
+      "close": 1557.5,
+      "confidence": -1.91,
+      "ann_vol_pct": 31.6,
+      "stop_pct": 9.94,
+      "turnover_20d_cr": 90.1
+    },
+    "LODHA": {
+      "sector": "Realty",
+      "close": 1230.0,
+      "confidence": 8.37,
+      "ann_vol_pct": 38.5,
+      "stop_pct": 12.13,
+      "turnover_20d_cr": 226.7
+    },
+    "LT": {
+      "sector": "Construction",
+      "close": 4324.8,
+      "confidence": 7.24,
+      "ann_vol_pct": 20.1,
+      "stop_pct": 6.34,
+      "turnover_20d_cr": 739.7
+    },
+    "LTF": {
+      "sector": "Financial Services",
+      "close": 267.3,
+      "confidence": -4.17,
+      "ann_vol_pct": 31.2,
+      "stop_pct": 9.82,
+      "turnover_20d_cr": 129.3
+    },
+    "LTFOODS": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 438.2,
+      "confidence": 4.25,
+      "ann_vol_pct": 33.2,
+      "stop_pct": 10.47,
+      "turnover_20d_cr": 18.2
+    },
+    "LTM": {
+      "sector": "Information Technology",
+      "close": 4161.2,
+      "confidence": -5.07,
+      "ann_vol_pct": 32.9,
+      "stop_pct": 10.35,
+      "turnover_20d_cr": 206.2
+    },
+    "LTTS": {
+      "sector": "Information Technology",
+      "close": 4525.2,
+      "confidence": 12.44,
+      "ann_vol_pct": 32.2,
+      "stop_pct": 10.15,
+      "turnover_20d_cr": 52.1
+    },
+    "LUPIN": {
+      "sector": "Healthcare",
+      "close": 2285.0,
+      "confidence": -2.15,
+      "ann_vol_pct": 26.9,
+      "stop_pct": 8.47,
+      "turnover_20d_cr": 201.3
+    },
+    "M&M": {
+      "sector": "Automobile and Auto Components",
+      "close": 3462.0,
+      "confidence": 5.45,
+      "ann_vol_pct": 27.3,
+      "stop_pct": 8.6,
+      "turnover_20d_cr": 733.1
+    },
+    "M&MFIN": {
+      "sector": "Financial Services",
+      "close": 263.65,
+      "confidence": -14.03,
+      "ann_vol_pct": 29.8,
+      "stop_pct": 9.38,
+      "turnover_20d_cr": 44.6
+    },
+    "MAHABANK": {
+      "sector": "Financial Services",
+      "close": 94.0,
+      "confidence": 11.65,
+      "ann_vol_pct": 47.2,
+      "stop_pct": 14.86,
+      "turnover_20d_cr": 336.6
+    },
+    "MANAPPURAM": {
+      "sector": "Financial Services",
+      "close": 255.0,
+      "confidence": -9.83,
+      "ann_vol_pct": 35.6,
+      "stop_pct": 11.21,
+      "turnover_20d_cr": 192.0
+    },
+    "MANKIND": {
+      "sector": "Healthcare",
+      "close": 2832.5,
+      "confidence": 13.33,
+      "ann_vol_pct": 24.6,
+      "stop_pct": 7.75,
+      "turnover_20d_cr": 120.9
+    },
+    "MARICO": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 972.0,
+      "confidence": 13.8,
+      "ann_vol_pct": 25.4,
+      "stop_pct": 7.99,
+      "turnover_20d_cr": 190.4
+    },
+    "MARUTI": {
+      "sector": "Automobile and Auto Components",
+      "close": 13576.0,
+      "confidence": -0.96,
+      "ann_vol_pct": 26.0,
+      "stop_pct": 8.2,
+      "turnover_20d_cr": 694.6
+    },
+    "MAXHEALTH": {
+      "sector": "Healthcare",
+      "close": 1142.9,
+      "confidence": 3.86,
+      "ann_vol_pct": 32.3,
+      "stop_pct": 10.16,
+      "turnover_20d_cr": 291.9
+    },
+    "MAZDOCK": {
+      "sector": "Capital Goods",
+      "close": 1850.0,
+      "confidence": -17.24,
+      "ann_vol_pct": 32.0,
+      "stop_pct": 10.07,
+      "turnover_20d_cr": 166.0
+    },
+    "MCX": {
+      "sector": "Financial Services",
+      "close": 4140.5,
+      "confidence": 19.62,
+      "ann_vol_pct": 39.5,
+      "stop_pct": 12.43,
+      "turnover_20d_cr": 955.9
+    },
+    "MEDANTA": {
+      "sector": "Healthcare",
+      "close": 1596.2,
+      "confidence": 11.69,
+      "ann_vol_pct": 31.8,
+      "stop_pct": 10.03,
+      "turnover_20d_cr": 53.3
+    },
+    "MFSL": {
+      "sector": "Financial Services",
+      "close": 1415.3,
+      "confidence": -7.27,
+      "ann_vol_pct": 31.4,
+      "stop_pct": 9.9,
+      "turnover_20d_cr": 122.3
+    },
+    "MGL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1119.8,
+      "confidence": -1.19,
+      "ann_vol_pct": 25.1,
+      "stop_pct": 7.89,
+      "turnover_20d_cr": 15.3
+    },
+    "MINDACORP": {
+      "sector": "Automobile and Auto Components",
+      "close": 829.4,
+      "confidence": 10.13,
+      "ann_vol_pct": 40.3,
+      "stop_pct": 12.69,
+      "turnover_20d_cr": 62.4
+    },
+    "MMTC": {
+      "sector": "Services",
+      "close": 49.91,
+      "confidence": -13.39,
+      "ann_vol_pct": 34.9,
+      "stop_pct": 10.98,
+      "turnover_20d_cr": 9.6
+    },
+    "MOTHERSON": {
+      "sector": "Automobile and Auto Components",
+      "close": 166.17,
+      "confidence": 9.66,
+      "ann_vol_pct": 38.8,
+      "stop_pct": 12.23,
+      "turnover_20d_cr": 386.5
+    },
+    "MOTILALOFS": {
+      "sector": "Financial Services",
+      "close": 1316.7,
+      "confidence": 17.27,
+      "ann_vol_pct": 37.4,
+      "stop_pct": 11.79,
+      "turnover_20d_cr": 175.4
+    },
+    "MPHASIS": {
+      "sector": "Information Technology",
+      "close": 2394.6,
+      "confidence": -0.25,
+      "ann_vol_pct": 34.9,
+      "stop_pct": 11.0,
+      "turnover_20d_cr": 299.1
+    },
+    "MRF": {
+      "sector": "Automobile and Auto Components",
+      "close": 131825.0,
+      "confidence": -2.0,
+      "ann_vol_pct": 20.4,
+      "stop_pct": 6.42,
+      "turnover_20d_cr": 56.2
+    },
+    "MRPL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 152.48,
+      "confidence": -1.89,
+      "ann_vol_pct": 40.1,
+      "stop_pct": 12.63,
+      "turnover_20d_cr": 50.8
+    },
+    "MSUMI": {
+      "sector": "Automobile and Auto Components",
+      "close": 42.71,
+      "confidence": 3.21,
+      "ann_vol_pct": 28.9,
+      "stop_pct": 9.09,
+      "turnover_20d_cr": 35.8
+    },
+    "MTARTECH": {
+      "sector": "Capital Goods",
+      "close": 7177.5,
+      "confidence": 7.0,
+      "ann_vol_pct": 58.4,
+      "stop_pct": 18.0,
+      "turnover_20d_cr": 257.2
+    },
+    "MUTHOOTFIN": {
+      "sector": "Financial Services",
+      "close": 2465.0,
+      "confidence": -13.96,
+      "ann_vol_pct": 32.9,
+      "stop_pct": 10.35,
+      "turnover_20d_cr": 289.9
+    },
+    "NAM-INDIA": {
+      "sector": "Financial Services",
+      "close": 997.25,
+      "confidence": -1.56,
+      "ann_vol_pct": 37.4,
+      "stop_pct": 11.79,
+      "turnover_20d_cr": 126.0
+    },
+    "NATCOPHARM": {
+      "sector": "Healthcare",
+      "close": 881.65,
+      "confidence": -6.75,
+      "ann_vol_pct": 31.3,
+      "stop_pct": 9.86,
+      "turnover_20d_cr": 57.1
+    },
+    "NATIONALUM": {
+      "sector": "Metals & Mining",
+      "close": 304.05,
+      "confidence": -7.91,
+      "ann_vol_pct": 35.8,
+      "stop_pct": 11.29,
+      "turnover_20d_cr": 194.1
+    },
+    "NAUKRI": {
+      "sector": "Consumer Services",
+      "close": 1240.4,
+      "confidence": 3.14,
+      "ann_vol_pct": 34.9,
+      "stop_pct": 11.01,
+      "turnover_20d_cr": 142.4
+    },
+    "NAVA": {
+      "sector": "Power",
+      "close": 518.7,
+      "confidence": -5.56,
+      "ann_vol_pct": 34.7,
+      "stop_pct": 10.93,
+      "turnover_20d_cr": 13.5
+    },
+    "NAVINFLUOR": {
+      "sector": "Chemicals",
+      "close": 12090.0,
+      "confidence": 20.0,
+      "ann_vol_pct": 32.9,
+      "stop_pct": 10.35,
+      "turnover_20d_cr": 222.4
+    },
+    "NBCC": {
+      "sector": "Construction",
+      "close": 72.29,
+      "confidence": -17.47,
+      "ann_vol_pct": 31.9,
+      "stop_pct": 10.04,
+      "turnover_20d_cr": 42.4
+    },
+    "NCC": {
+      "sector": "Construction",
+      "close": 116.28,
+      "confidence": -14.8,
+      "ann_vol_pct": 31.4,
+      "stop_pct": 9.88,
+      "turnover_20d_cr": 24.8
+    },
+    "NESTLEIND": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1318.1,
+      "confidence": -2.99,
+      "ann_vol_pct": 24.0,
+      "stop_pct": 7.55,
+      "turnover_20d_cr": 162.4
+    },
+    "NETWEB": {
+      "sector": "Information Technology",
+      "close": 4511.2,
+      "confidence": 1.17,
+      "ann_vol_pct": 42.6,
+      "stop_pct": 13.41,
+      "turnover_20d_cr": 305.3
+    },
+    "NEULANDLAB": {
+      "sector": "Healthcare",
+      "close": 23045.0,
+      "confidence": 12.49,
+      "ann_vol_pct": 35.5,
+      "stop_pct": 11.19,
+      "turnover_20d_cr": 93.4
+    },
+    "NH": {
+      "sector": "Healthcare",
+      "close": 2115.9,
+      "confidence": 8.21,
+      "ann_vol_pct": 26.5,
+      "stop_pct": 8.34,
+      "turnover_20d_cr": 44.8
+    },
+    "NHPC": {
+      "sector": "Power",
+      "close": 76.2,
+      "confidence": 0.24,
+      "ann_vol_pct": 25.8,
+      "stop_pct": 8.13,
+      "turnover_20d_cr": 70.8
+    },
+    "NIACL": {
+      "sector": "Financial Services",
+      "close": 143.82,
+      "confidence": -10.62,
+      "ann_vol_pct": 37.8,
+      "stop_pct": 11.91,
+      "turnover_20d_cr": 8.7
+    },
+    "NLCINDIA": {
+      "sector": "Power",
+      "close": 229.78,
+      "confidence": -12.15,
+      "ann_vol_pct": 39.2,
+      "stop_pct": 12.34,
+      "turnover_20d_cr": 40.7
+    },
+    "NMDC": {
+      "sector": "Metals & Mining",
+      "close": 66.95,
+      "confidence": -14.68,
+      "ann_vol_pct": 28.7,
+      "stop_pct": 9.03,
+      "turnover_20d_cr": 81.4
+    },
+    "NSLNISP": {
+      "sector": "Metals & Mining",
+      "close": 34.91,
+      "confidence": -12.97,
+      "ann_vol_pct": 25.9,
+      "stop_pct": 8.16,
+      "turnover_20d_cr": 8.1
+    },
+    "NTPC": {
+      "sector": "Power",
+      "close": 322.55,
+      "confidence": -6.48,
+      "ann_vol_pct": 23.8,
+      "stop_pct": 7.5,
+      "turnover_20d_cr": 331.9
+    },
+    "NUVAMA": {
+      "sector": "Financial Services",
+      "close": 1781.2,
+      "confidence": 7.34,
+      "ann_vol_pct": 32.6,
+      "stop_pct": 10.26,
+      "turnover_20d_cr": 43.0
+    },
+    "NUVOCO": {
+      "sector": "Construction Materials",
+      "close": 336.6,
+      "confidence": 3.3,
+      "ann_vol_pct": 35.2,
+      "stop_pct": 11.07,
+      "turnover_20d_cr": 25.3
+    },
+    "NYKAA": {
+      "sector": "Consumer Services",
+      "close": 385.0,
+      "confidence": 16.35,
+      "ann_vol_pct": 30.8,
+      "stop_pct": 9.71,
+      "turnover_20d_cr": 185.6
+    },
+    "OBEROIRLTY": {
+      "sector": "Realty",
+      "close": 1840.3,
+      "confidence": 6.24,
+      "ann_vol_pct": 29.8,
+      "stop_pct": 9.4,
+      "turnover_20d_cr": 100.9
+    },
+    "OFSS": {
+      "sector": "Information Technology",
+      "close": 9378.0,
+      "confidence": -1.71,
+      "ann_vol_pct": 29.0,
+      "stop_pct": 9.13,
+      "turnover_20d_cr": 166.1
+    },
+    "OIL": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 431.5,
+      "confidence": -2.48,
+      "ann_vol_pct": 27.2,
+      "stop_pct": 8.55,
+      "turnover_20d_cr": 63.9
+    },
+    "OLECTRA": {
+      "sector": "Automobile and Auto Components",
+      "close": 941.8,
+      "confidence": -15.32,
+      "ann_vol_pct": 37.3,
+      "stop_pct": 11.75,
+      "turnover_20d_cr": 31.3
+    },
+    "ONGC": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 217.0,
+      "confidence": -10.39,
+      "ann_vol_pct": 22.9,
+      "stop_pct": 7.23,
+      "turnover_20d_cr": 249.5
+    },
+    "PAGEIND": {
+      "sector": "Textiles",
+      "close": 30255.0,
+      "confidence": -13.21,
+      "ann_vol_pct": 31.9,
+      "stop_pct": 10.04,
+      "turnover_20d_cr": 91.1
+    },
+    "PARADEEP": {
+      "sector": "Chemicals",
+      "close": 156.22,
+      "confidence": 1.94,
+      "ann_vol_pct": 41.2,
+      "stop_pct": 12.99,
+      "turnover_20d_cr": 94.6
+    },
+    "PATANJALI": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 311.4,
+      "confidence": -8.69,
+      "ann_vol_pct": 59.4,
+      "stop_pct": 18.0,
+      "turnover_20d_cr": 333.8
+    },
+    "PAYTM": {
+      "sector": "Financial Services",
+      "close": 1680.0,
+      "confidence": 13.62,
+      "ann_vol_pct": 42.2,
+      "stop_pct": 13.28,
+      "turnover_20d_cr": 675.4
+    },
+    "PCBL": {
+      "sector": "Chemicals",
+      "close": 249.55,
+      "confidence": -10.84,
+      "ann_vol_pct": 37.5,
+      "stop_pct": 11.8,
+      "turnover_20d_cr": 21.7
+    },
+    "PERSISTENT": {
+      "sector": "Information Technology",
+      "close": 6429.0,
+      "confidence": 10.63,
+      "ann_vol_pct": 31.2,
+      "stop_pct": 9.83,
+      "turnover_20d_cr": 340.2
+    },
+    "PETRONET": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 340.05,
+      "confidence": 12.02,
+      "ann_vol_pct": 31.0,
+      "stop_pct": 9.75,
+      "turnover_20d_cr": 100.5
+    },
+    "PFC": {
+      "sector": "Financial Services",
+      "close": 315.3,
+      "confidence": -15.6,
+      "ann_vol_pct": 27.4,
+      "stop_pct": 8.64,
+      "turnover_20d_cr": 189.5
+    },
+    "PFOCUS": {
+      "sector": "Media Entertainment & Publication",
+      "close": 251.64,
+      "confidence": -1.9,
+      "ann_vol_pct": 56.8,
+      "stop_pct": 17.9,
+      "turnover_20d_cr": 101.5
+    },
+    "PGEL": {
+      "sector": "Consumer Durables",
+      "close": 566.0,
+      "confidence": 0.94,
+      "ann_vol_pct": 44.0,
+      "stop_pct": 13.85,
+      "turnover_20d_cr": 69.0
+    },
+    "PHOENIXLTD": {
+      "sector": "Realty",
+      "close": 2201.4,
+      "confidence": 12.43,
+      "ann_vol_pct": 34.8,
+      "stop_pct": 10.97,
+      "turnover_20d_cr": 165.4
+    },
+    "PIDILITIND": {
+      "sector": "Chemicals",
+      "close": 1602.3,
+      "confidence": 4.26,
+      "ann_vol_pct": 24.1,
+      "stop_pct": 7.59,
+      "turnover_20d_cr": 156.7
+    },
+    "PIIND": {
+      "sector": "Chemicals",
+      "close": 1327.8,
+      "confidence": -20.0,
+      "ann_vol_pct": 54.0,
+      "stop_pct": 17.01,
+      "turnover_20d_cr": 303.1
+    },
+    "PNB": {
+      "sector": "Financial Services",
+      "close": 148.7,
+      "confidence": 15.51,
+      "ann_vol_pct": 35.9,
+      "stop_pct": 11.31,
+      "turnover_20d_cr": 408.7
+    },
+    "PNBHOUSING": {
+      "sector": "Financial Services",
+      "close": 1105.0,
+      "confidence": 7.26,
+      "ann_vol_pct": 30.9,
+      "stop_pct": 9.73,
+      "turnover_20d_cr": 69.3
+    },
+    "POLICYBZR": {
+      "sector": "Financial Services",
+      "close": 1236.0,
+      "confidence": -13.75,
+      "ann_vol_pct": 48.3,
+      "stop_pct": 15.22,
+      "turnover_20d_cr": 451.5
+    },
+    "POLYCAB": {
+      "sector": "Capital Goods",
+      "close": 7337.0,
+      "confidence": -9.37,
+      "ann_vol_pct": 29.5,
+      "stop_pct": 9.31,
+      "turnover_20d_cr": 282.1
+    },
+    "POLYMED": {
+      "sector": "Healthcare",
+      "close": 1834.2,
+      "confidence": 1.48,
+      "ann_vol_pct": 39.1,
+      "stop_pct": 12.31,
+      "turnover_20d_cr": 26.1
+    },
+    "POONAWALLA": {
+      "sector": "Financial Services",
+      "close": 542.2,
+      "confidence": 9.96,
+      "ann_vol_pct": 36.0,
+      "stop_pct": 11.35,
+      "turnover_20d_cr": 95.5
+    },
+    "POWERGRID": {
+      "sector": "Power",
+      "close": 266.4,
+      "confidence": -3.79,
+      "ann_vol_pct": 25.4,
+      "stop_pct": 8.0,
+      "turnover_20d_cr": 310.4
+    },
+    "POWERINDIA": {
+      "sector": "Capital Goods",
+      "close": 32000.0,
+      "confidence": 3.74,
+      "ann_vol_pct": 41.9,
+      "stop_pct": 13.2,
+      "turnover_20d_cr": 382.1
+    },
+    "PPLPHARMA": {
+      "sector": "Healthcare",
+      "close": 273.77,
+      "confidence": 17.14,
+      "ann_vol_pct": 37.8,
+      "stop_pct": 11.92,
+      "turnover_20d_cr": 156.2
+    },
+    "PRESTIGE": {
+      "sector": "Realty",
+      "close": 1659.7,
+      "confidence": 5.96,
+      "ann_vol_pct": 42.1,
+      "stop_pct": 13.27,
+      "turnover_20d_cr": 197.6
+    },
+    "PRIVISCL": {
+      "sector": "Chemicals",
+      "close": 3983.3,
+      "confidence": 1.62,
+      "ann_vol_pct": 35328.2,
+      "stop_pct": 18.0,
+      "turnover_20d_cr": 45.5
+    },
+    "PTCIL": {
+      "sector": "Capital Goods",
+      "close": 26570.0,
+      "confidence": 14.61,
+      "ann_vol_pct": 43.7,
+      "stop_pct": 13.75,
+      "turnover_20d_cr": 105.3
+    },
+    "PVRINOX": {
+      "sector": "Media Entertainment & Publication",
+      "close": 1712.7,
+      "confidence": 20.0,
+      "ann_vol_pct": 32.9,
+      "stop_pct": 10.35,
+      "turnover_20d_cr": 116.0
+    },
+    "RADICO": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 4270.0,
+      "confidence": 11.72,
+      "ann_vol_pct": 35.0,
+      "stop_pct": 11.04,
+      "turnover_20d_cr": 212.7
+    },
+    "RAILTEL": {
+      "sector": "Telecommunication",
+      "close": 236.37,
+      "confidence": -14.31,
+      "ann_vol_pct": 37.3,
+      "stop_pct": 11.73,
+      "turnover_20d_cr": 22.6
+    },
+    "RAINBOW": {
+      "sector": "Healthcare",
+      "close": 1331.8,
+      "confidence": -3.57,
+      "ann_vol_pct": 30.3,
+      "stop_pct": 9.55,
+      "turnover_20d_cr": 24.5
+    },
+    "RAMCOCEM": {
+      "sector": "Construction Materials",
+      "close": 751.15,
+      "confidence": -15.21,
+      "ann_vol_pct": 24.6,
+      "stop_pct": 7.75,
+      "turnover_20d_cr": 14.5
+    },
+    "RBLBANK": {
+      "sector": "Financial Services",
+      "close": 418.25,
+      "confidence": 9.4,
+      "ann_vol_pct": 33.8,
+      "stop_pct": 10.65,
+      "turnover_20d_cr": 206.1
+    },
+    "RECLTD": {
+      "sector": "Financial Services",
+      "close": 286.5,
+      "confidence": -12.99,
+      "ann_vol_pct": 27.7,
+      "stop_pct": 8.74,
+      "turnover_20d_cr": 85.3
+    },
+    "REDINGTON": {
+      "sector": "Services",
+      "close": 309.8,
+      "confidence": 2.93,
+      "ann_vol_pct": 43.2,
+      "stop_pct": 13.62,
+      "turnover_20d_cr": 93.5
+    },
+    "RELIANCE": {
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1246.0,
+      "confidence": -2.3,
+      "ann_vol_pct": 26.6,
+      "stop_pct": 8.39,
+      "turnover_20d_cr": 2245.3
+    },
+    "RHIM": {
+      "sector": "Capital Goods",
+      "close": 343.7,
+      "confidence": -9.51,
+      "ann_vol_pct": 30.8,
+      "stop_pct": 9.7,
+      "turnover_20d_cr": 14.2
+    },
+    "RITES": {
+      "sector": "Construction",
+      "close": 178.03,
+      "confidence": -13.89,
+      "ann_vol_pct": 26.7,
+      "stop_pct": 8.4,
+      "turnover_20d_cr": 8.7
+    },
+    "RKFORGE": {
+      "sector": "Automobile and Auto Components",
+      "close": 924.7,
+      "confidence": 15.76,
+      "ann_vol_pct": 42.3,
+      "stop_pct": 13.33,
+      "turnover_20d_cr": 79.1
+    },
+    "RPOWER": {
+      "sector": "Power",
+      "close": 15.93,
+      "confidence": -20.0,
+      "ann_vol_pct": 39.7,
+      "stop_pct": 12.52,
+      "turnover_20d_cr": 26.1
+    },
+    "RRKABEL": {
+      "sector": "Capital Goods",
+      "close": 1609.3,
+      "confidence": -10.82,
+      "ann_vol_pct": 44.0,
+      "stop_pct": 13.84,
+      "turnover_20d_cr": 79.5
+    },
+    "RVNL": {
+      "sector": "Construction",
+      "close": 185.6,
+      "confidence": -18.32,
+      "ann_vol_pct": 34.4,
+      "stop_pct": 10.84,
+      "turnover_20d_cr": 110.2
+    },
+    "SAIL": {
+      "sector": "Metals & Mining",
+      "close": 157.17,
+      "confidence": -3.12,
+      "ann_vol_pct": 31.3,
+      "stop_pct": 9.87,
+      "turnover_20d_cr": 333.4
+    },
+    "SAMMAANCAP": {
+      "sector": "Financial Services",
+      "close": 127.03,
+      "confidence": -9.38,
+      "ann_vol_pct": 46.2,
+      "stop_pct": 14.55,
+      "turnover_20d_cr": 127.3
+    },
+    "SANSERA": {
+      "sector": "Automobile and Auto Components",
+      "close": 5263.6,
+      "confidence": 20.0,
+      "ann_vol_pct": 33.4,
+      "stop_pct": 10.53,
+      "turnover_20d_cr": 114.9
+    },
+    "SARDAEN": {
+      "sector": "Metals & Mining",
+      "close": 461.2,
+      "confidence": -6.94,
+      "ann_vol_pct": 34.0,
+      "stop_pct": 10.72,
+      "turnover_20d_cr": 9.6
+    },
+    "SBICARD": {
+      "sector": "Financial Services",
+      "close": 557.85,
+      "confidence": -14.73,
+      "ann_vol_pct": 27.2,
+      "stop_pct": 8.56,
+      "turnover_20d_cr": 68.7
+    },
+    "SBILIFE": {
+      "sector": "Financial Services",
+      "close": 1809.7,
+      "confidence": -0.36,
+      "ann_vol_pct": 21.5,
+      "stop_pct": 6.76,
+      "turnover_20d_cr": 179.1
+    },
+    "SBIN": {
+      "sector": "Financial Services",
+      "close": 1112.0,
+      "confidence": 7.94,
+      "ann_vol_pct": 29.0,
+      "stop_pct": 9.13,
+      "turnover_20d_cr": 1275.6
+    },
+    "SCHAEFFLER": {
+      "sector": "Automobile and Auto Components",
+      "close": 3707.6,
+      "confidence": -5.31,
+      "ann_vol_pct": 28.7,
+      "stop_pct": 9.05,
+      "turnover_20d_cr": 61.7
+    },
+    "SCHNEIDER": {
+      "sector": "Capital Goods",
+      "close": 1030.6,
+      "confidence": -2.66,
+      "ann_vol_pct": 40.5,
+      "stop_pct": 12.76,
+      "turnover_20d_cr": 21.2
+    },
+    "SCI": {
+      "sector": "Services",
+      "close": 204.47,
+      "confidence": -8.87,
+      "ann_vol_pct": 42.0,
+      "stop_pct": 13.23,
+      "turnover_20d_cr": 50.1
+    },
+    "SHREECEM": {
+      "sector": "Construction Materials",
+      "close": 23410.0,
+      "confidence": -3.11,
+      "ann_vol_pct": 23.6,
+      "stop_pct": 7.43,
+      "turnover_20d_cr": 55.1
+    },
+    "SHRIPISTON": {
+      "sector": "Automobile and Auto Components",
+      "close": 4586.1,
+      "confidence": 9.23,
+      "ann_vol_pct": 40.8,
+      "stop_pct": 12.84,
+      "turnover_20d_cr": 54.0
+    },
+    "SHRIRAMFIN": {
+      "sector": "Financial Services",
+      "close": 889.0,
+      "confidence": -3.48,
+      "ann_vol_pct": 33.8,
+      "stop_pct": 10.64,
+      "turnover_20d_cr": 943.0
+    },
+    "SHYAMMETL": {
+      "sector": "Capital Goods",
+      "close": 1283.0,
+      "confidence": 19.71,
+      "ann_vol_pct": 30.6,
+      "stop_pct": 9.65,
+      "turnover_20d_cr": 34.2
+    },
+    "SIEMENS": {
+      "sector": "Capital Goods",
+      "close": 3757.3,
+      "confidence": 1.78,
+      "ann_vol_pct": 27.9,
+      "stop_pct": 8.79,
+      "turnover_20d_cr": 139.4
+    },
+    "SIGNATURE": {
+      "sector": "Realty",
+      "close": 840.65,
+      "confidence": -0.97,
+      "ann_vol_pct": 37.7,
+      "stop_pct": 11.88,
+      "turnover_20d_cr": 36.2
+    },
+    "SJVN": {
+      "sector": "Power",
+      "close": 53.54,
+      "confidence": -17.28,
+      "ann_vol_pct": 35.0,
+      "stop_pct": 11.03,
+      "turnover_20d_cr": 60.2
+    },
+    "SOBHA": {
+      "sector": "Realty",
+      "close": 1326.6,
+      "confidence": -2.25,
+      "ann_vol_pct": 35.1,
+      "stop_pct": 11.05,
+      "turnover_20d_cr": 21.8
+    },
+    "SOLARINDS": {
+      "sector": "Chemicals",
+      "close": 19990.0,
+      "confidence": 10.29,
+      "ann_vol_pct": 30.8,
+      "stop_pct": 9.71,
+      "turnover_20d_cr": 231.3
+    },
+    "SONACOMS": {
+      "sector": "Automobile and Auto Components",
+      "close": 984.2,
+      "confidence": 20.0,
+      "ann_vol_pct": 32.2,
+      "stop_pct": 10.15,
+      "turnover_20d_cr": 193.9
+    },
+    "SRF": {
+      "sector": "Chemicals",
+      "close": 2666.5,
+      "confidence": -1.71,
+      "ann_vol_pct": 25.4,
+      "stop_pct": 8.01,
+      "turnover_20d_cr": 82.8
+    },
+    "STARHEALTH": {
+      "sector": "Financial Services",
+      "close": 628.4,
+      "confidence": 9.44,
+      "ann_vol_pct": 28.8,
+      "stop_pct": 9.06,
+      "turnover_20d_cr": 28.0
+    },
+    "SUMICHEM": {
+      "sector": "Chemicals",
+      "close": 370.6,
+      "confidence": -16.89,
+      "ann_vol_pct": 35.6,
+      "stop_pct": 11.21,
+      "turnover_20d_cr": 12.0
+    },
+    "SUNDARMFIN": {
+      "sector": "Financial Services",
+      "close": 4190.9,
+      "confidence": -6.62,
+      "ann_vol_pct": 27.6,
+      "stop_pct": 8.7,
+      "turnover_20d_cr": 31.3
+    },
+    "SUNPHARMA": {
+      "sector": "Healthcare",
+      "close": 2170.8,
+      "confidence": 7.42,
+      "ann_vol_pct": 28.3,
+      "stop_pct": 8.9,
+      "turnover_20d_cr": 559.2
+    },
+    "SUNTV": {
+      "sector": "Media Entertainment & Publication",
+      "close": 586.6,
+      "confidence": 7.05,
+      "ann_vol_pct": 42.8,
+      "stop_pct": 13.48,
+      "turnover_20d_cr": 27.8
+    },
+    "SUPREMEIND": {
+      "sector": "Capital Goods",
+      "close": 3007.7,
+      "confidence": -10.12,
+      "ann_vol_pct": 28.6,
+      "stop_pct": 9.01,
+      "turnover_20d_cr": 72.9
+    },
+    "SUZLON": {
+      "sector": "Capital Goods",
+      "close": 33.46,
+      "confidence": -20.0,
+      "ann_vol_pct": 35.1,
+      "stop_pct": 11.04,
+      "turnover_20d_cr": 160.0
+    },
+    "SWANCORP": {
+      "sector": "Chemicals",
+      "close": 271.84,
+      "confidence": -15.65,
+      "ann_vol_pct": 42.3,
+      "stop_pct": 13.34,
+      "turnover_20d_cr": 50.1
+    },
+    "SYNGENE": {
+      "sector": "Healthcare",
+      "close": 443.6,
+      "confidence": -2.96,
+      "ann_vol_pct": 42.7,
+      "stop_pct": 13.46,
+      "turnover_20d_cr": 43.3
+    },
+    "SYRMA": {
+      "sector": "Capital Goods",
+      "close": 1708.5,
+      "confidence": 14.25,
+      "ann_vol_pct": 44.8,
+      "stop_pct": 14.1,
+      "turnover_20d_cr": 188.3
+    },
+    "TARIL": {
+      "sector": "Capital Goods",
+      "close": 282.9,
+      "confidence": -3.2,
+      "ann_vol_pct": 38.7,
+      "stop_pct": 12.19,
+      "turnover_20d_cr": 26.9
+    },
+    "TATACHEM": {
+      "sector": "Chemicals",
+      "close": 671.95,
+      "confidence": -2.85,
+      "ann_vol_pct": 41.0,
+      "stop_pct": 12.9,
+      "turnover_20d_cr": 161.6
+    },
+    "TATACOMM": {
+      "sector": "Telecommunication",
+      "close": 1790.8,
+      "confidence": 0.85,
+      "ann_vol_pct": 38.1,
+      "stop_pct": 12.01,
+      "turnover_20d_cr": 62.1
+    },
+    "TATACONSUM": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1166.2,
+      "confidence": 4.28,
+      "ann_vol_pct": 27.2,
+      "stop_pct": 8.58,
+      "turnover_20d_cr": 157.4
+    },
+    "TATAELXSI": {
+      "sector": "Information Technology",
+      "close": 3760.0,
+      "confidence": -5.95,
+      "ann_vol_pct": 42.4,
+      "stop_pct": 13.37,
+      "turnover_20d_cr": 310.6
+    },
+    "TATAINVEST": {
+      "sector": "Financial Services",
+      "close": 600.0,
+      "confidence": -5.1,
+      "ann_vol_pct": 38.4,
+      "stop_pct": 12.1,
+      "turnover_20d_cr": 69.0
+    },
+    "TATAPOWER": {
+      "sector": "Power",
+      "close": 322.95,
+      "confidence": -13.47,
+      "ann_vol_pct": 24.5,
+      "stop_pct": 7.72,
+      "turnover_20d_cr": 192.8
+    },
+    "TATASTEEL": {
+      "sector": "Metals & Mining",
+      "close": 163.04,
+      "confidence": -8.48,
+      "ann_vol_pct": 30.6,
+      "stop_pct": 9.64,
+      "turnover_20d_cr": 694.4
+    },
+    "TATATECH": {
+      "sector": "Information Technology",
+      "close": 676.45,
+      "confidence": -2.88,
+      "ann_vol_pct": 28.6,
+      "stop_pct": 9.02,
+      "turnover_20d_cr": 63.4
+    },
+    "TBOTEK": {
+      "sector": "Consumer Services",
+      "close": 1507.1,
+      "confidence": 1.42,
+      "ann_vol_pct": 29.9,
+      "stop_pct": 9.42,
+      "turnover_20d_cr": 10.6
+    },
+    "TCS": {
+      "sector": "Information Technology",
+      "close": 2540.0,
+      "confidence": 1.24,
+      "ann_vol_pct": 30.8,
+      "stop_pct": 9.71,
+      "turnover_20d_cr": 1046.7
+    },
+    "TDPOWERSYS": {
+      "sector": "Capital Goods",
+      "close": 628.15,
+      "confidence": 4.58,
+      "ann_vol_pct": 51.9,
+      "stop_pct": 16.34,
+      "turnover_20d_cr": 222.1
+    },
+    "TECHM": {
+      "sector": "Information Technology",
+      "close": 960.8,
+      "confidence": 13.56,
+      "ann_vol_pct": 32.1,
+      "stop_pct": 10.12,
+      "turnover_20d_cr": 539.9
+    },
+    "TECHNOE": {
+      "sector": "Construction",
+      "close": 950.8,
+      "confidence": -7.4,
+      "ann_vol_pct": 41.0,
+      "stop_pct": 12.91,
+      "turnover_20d_cr": 87.5
+    },
+    "TEGA": {
+      "sector": "Capital Goods",
+      "close": 1506.8,
+      "confidence": -7.3,
+      "ann_vol_pct": 36.3,
+      "stop_pct": 11.44,
+      "turnover_20d_cr": 21.4
+    },
+    "TEJASNET": {
+      "sector": "Telecommunication",
+      "close": 387.6,
+      "confidence": -13.33,
+      "ann_vol_pct": 45.2,
+      "stop_pct": 14.22,
+      "turnover_20d_cr": 107.2
+    },
+    "THANGAMAYL": {
+      "sector": "Consumer Durables",
+      "close": 3524.2,
+      "confidence": -11.88,
+      "ann_vol_pct": 40.1,
+      "stop_pct": 12.64,
+      "turnover_20d_cr": 27.1
+    },
+    "THERMAX": {
+      "sector": "Capital Goods",
+      "close": 2693.1,
+      "confidence": -18.07,
+      "ann_vol_pct": 37.4,
+      "stop_pct": 11.77,
+      "turnover_20d_cr": 114.7
+    },
+    "TIINDIA": {
+      "sector": "Automobile and Auto Components",
+      "close": 2107.0,
+      "confidence": -17.5,
+      "ann_vol_pct": 31.6,
+      "stop_pct": 9.94,
+      "turnover_20d_cr": 61.9
+    },
+    "TIMKEN": {
+      "sector": "Capital Goods",
+      "close": 3060.3,
+      "confidence": -5.03,
+      "ann_vol_pct": 25.0,
+      "stop_pct": 7.86,
+      "turnover_20d_cr": 21.0
+    },
+    "TITAGARH": {
+      "sector": "Capital Goods",
+      "close": 702.95,
+      "confidence": -8.7,
+      "ann_vol_pct": 32.2,
+      "stop_pct": 10.14,
+      "turnover_20d_cr": 51.8
+    },
+    "TITAN": {
+      "sector": "Consumer Durables",
+      "close": 4662.6,
+      "confidence": 5.96,
+      "ann_vol_pct": 25.9,
+      "stop_pct": 8.15,
+      "turnover_20d_cr": 528.0
+    },
+    "TMPV": {
+      "sector": "Automobile and Auto Components",
+      "close": 257.1,
+      "confidence": -17.51,
+      "ann_vol_pct": 36.1,
+      "stop_pct": 11.37,
+      "turnover_20d_cr": 284.7
+    },
+    "TORNTPHARM": {
+      "sector": "Healthcare",
+      "close": 5264.0,
+      "confidence": 12.35,
+      "ann_vol_pct": 22.9,
+      "stop_pct": 7.22,
+      "turnover_20d_cr": 222.7
+    },
+    "TORNTPOWER": {
+      "sector": "Power",
+      "close": 1162.6,
+      "confidence": -11.98,
+      "ann_vol_pct": 28.0,
+      "stop_pct": 8.81,
+      "turnover_20d_cr": 26.3
+    },
+    "TRENT": {
+      "sector": "Consumer Services",
+      "close": 3195.9,
+      "confidence": 7.5,
+      "ann_vol_pct": 31.0,
+      "stop_pct": 9.75,
+      "turnover_20d_cr": 472.0
+    },
+    "TRIDENT": {
+      "sector": "Textiles",
+      "close": 26.01,
+      "confidence": -0.15,
+      "ann_vol_pct": 44.6,
+      "stop_pct": 14.04,
+      "turnover_20d_cr": 108.0
+    },
+    "TRITURBINE": {
+      "sector": "Capital Goods",
+      "close": 485.4,
+      "confidence": -12.48,
+      "ann_vol_pct": 36.3,
+      "stop_pct": 11.45,
+      "turnover_20d_cr": 50.0
+    },
+    "TTML": {
+      "sector": "Telecommunication",
+      "close": 30.58,
+      "confidence": -12.75,
+      "ann_vol_pct": 51.3,
+      "stop_pct": 16.17,
+      "turnover_20d_cr": 30.2
+    },
+    "TVSMOTOR": {
+      "sector": "Automobile and Auto Components",
+      "close": 4350.3,
+      "confidence": 11.75,
+      "ann_vol_pct": 31.1,
+      "stop_pct": 9.79,
+      "turnover_20d_cr": 389.7
+    },
+    "UBL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1269.4,
+      "confidence": -10.49,
+      "ann_vol_pct": 22.3,
+      "stop_pct": 7.01,
+      "turnover_20d_cr": 19.0
+    },
+    "UCOBANK": {
+      "sector": "Financial Services",
+      "close": 23.23,
+      "confidence": -8.39,
+      "ann_vol_pct": 28.4,
+      "stop_pct": 8.93,
+      "turnover_20d_cr": 16.0
+    },
+    "ULTRACEMCO": {
+      "sector": "Construction Materials",
+      "close": 12119.0,
+      "confidence": 6.16,
+      "ann_vol_pct": 23.8,
+      "stop_pct": 7.48,
+      "turnover_20d_cr": 323.0
+    },
+    "UNIONBANK": {
+      "sector": "Financial Services",
+      "close": 206.5,
+      "confidence": 11.08,
+      "ann_vol_pct": 40.3,
+      "stop_pct": 12.68,
+      "turnover_20d_cr": 365.6
+    },
+    "UNITDSPR": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1435.0,
+      "confidence": 3.8,
+      "ann_vol_pct": 25.3,
+      "stop_pct": 7.96,
+      "turnover_20d_cr": 107.6
+    },
+    "UNOMINDA": {
+      "sector": "Automobile and Auto Components",
+      "close": 1377.0,
+      "confidence": 10.86,
+      "ann_vol_pct": 36.4,
+      "stop_pct": 11.47,
+      "turnover_20d_cr": 125.3
+    },
+    "UPL": {
+      "sector": "Chemicals",
+      "close": 502.15,
+      "confidence": -11.56,
+      "ann_vol_pct": 29.1,
+      "stop_pct": 9.15,
+      "turnover_20d_cr": 123.8
+    },
+    "USHAMART": {
+      "sector": "Capital Goods",
+      "close": 433.15,
+      "confidence": -2.43,
+      "ann_vol_pct": 39.9,
+      "stop_pct": 12.55,
+      "turnover_20d_cr": 25.1
+    },
+    "UTIAMC": {
+      "sector": "Financial Services",
+      "close": 820.7,
+      "confidence": -14.83,
+      "ann_vol_pct": 21.8,
+      "stop_pct": 6.86,
+      "turnover_20d_cr": 5.4
+    },
+    "VBL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 436.0,
+      "confidence": -5.47,
+      "ann_vol_pct": 32.6,
+      "stop_pct": 10.27,
+      "turnover_20d_cr": 193.0
+    },
+    "VEDL": {
+      "sector": "Metals & Mining",
+      "close": 230.74,
+      "confidence": -20.0,
+      "ann_vol_pct": 35.2,
+      "stop_pct": 11.1,
+      "turnover_20d_cr": 246.2
+    },
+    "VIJAYA": {
+      "sector": "Healthcare",
+      "close": 1573.2,
+      "confidence": 13.99,
+      "ann_vol_pct": 34.5,
+      "stop_pct": 10.87,
+      "turnover_20d_cr": 29.9
+    },
+    "VOLTAS": {
+      "sector": "Consumer Durables",
+      "close": 1201.0,
+      "confidence": -4.48,
+      "ann_vol_pct": 33.2,
+      "stop_pct": 10.47,
+      "turnover_20d_cr": 126.3
+    },
+    "VTL": {
+      "sector": "Textiles",
+      "close": 523.95,
+      "confidence": -4.63,
+      "ann_vol_pct": 27.1,
+      "stop_pct": 8.55,
+      "turnover_20d_cr": 14.7
+    },
+    "WELCORP": {
+      "sector": "Capital Goods",
+      "close": 2333.3,
+      "confidence": 16.44,
+      "ann_vol_pct": 46.3,
+      "stop_pct": 14.58,
+      "turnover_20d_cr": 160.4
+    },
+    "WELSPUNLIV": {
+      "sector": "Textiles",
+      "close": 290.9,
+      "confidence": 20.0,
+      "ann_vol_pct": 42.3,
+      "stop_pct": 13.33,
+      "turnover_20d_cr": 160.0
+    },
+    "WHIRLPOOL": {
+      "sector": "Consumer Durables",
+      "close": 795.45,
+      "confidence": -4.9,
+      "ann_vol_pct": 29.2,
+      "stop_pct": 9.2,
+      "turnover_20d_cr": 16.0
+    },
+    "WIPRO": {
+      "sector": "Information Technology",
+      "close": 186.8,
+      "confidence": -2.85,
+      "ann_vol_pct": 27.2,
+      "stop_pct": 8.57,
+      "turnover_20d_cr": 233.9
+    },
+    "WOCKPHARMA": {
+      "sector": "Healthcare",
+      "close": 2370.4,
+      "confidence": 11.94,
+      "ann_vol_pct": 48.9,
+      "stop_pct": 15.4,
+      "turnover_20d_cr": 291.4
+    },
+    "YESBANK": {
+      "sector": "Financial Services",
+      "close": 18.58,
+      "confidence": -10.47,
+      "ann_vol_pct": 42.6,
+      "stop_pct": 13.42,
+      "turnover_20d_cr": 184.5
+    },
+    "ZEEL": {
+      "sector": "Media Entertainment & Publication",
+      "close": 63.63,
+      "confidence": -18.36,
+      "ann_vol_pct": 43.4,
+      "stop_pct": 13.67,
+      "turnover_20d_cr": 63.5
+    },
+    "ZENSARTECH": {
+      "sector": "Information Technology",
+      "close": 561.9,
+      "confidence": 1.8,
+      "ann_vol_pct": 39.0,
+      "stop_pct": 12.27,
+      "turnover_20d_cr": 42.9
+    },
+    "ZENTEC": {
+      "sector": "Capital Goods",
+      "close": 1860.1,
+      "confidence": 5.87,
+      "ann_vol_pct": 44.7,
+      "stop_pct": 14.09,
+      "turnover_20d_cr": 178.0
+    },
+    "ZFCVINDIA": {
+      "sector": "Automobile and Auto Components",
+      "close": 2042.8,
+      "confidence": -9.82,
+      "ann_vol_pct": 29.3,
+      "stop_pct": 9.24,
+      "turnover_20d_cr": 19.3
+    },
+    "ZYDUSLIFE": {
+      "sector": "Healthcare",
+      "close": 1339.3,
+      "confidence": 12.5,
+      "ann_vol_pct": 31.3,
+      "stop_pct": 9.87,
+      "turnover_20d_cr": 185.5
+    },
+    "ZYDUSWELL": {
+      "sector": "Fast Moving Consumer Goods",
+      "close": 433.75,
+      "confidence": -8.89,
+      "ann_vol_pct": 26.5,
+      "stop_pct": 8.33,
+      "turnover_20d_cr": 6.4
+    }
+  }
 }
