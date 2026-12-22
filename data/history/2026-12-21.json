@@ -5,21 +5,21 @@
     "strict_throttle": 0.0,
     "index_above_ema100": false,
     "breadth_above_ema50_pct": 31.7,
-    "fdm": 1.11
+    "fdm": 1.26
   },
   "profiles": {
     "defensive": {
-      "equity_pct": 50.0,
-      "liquid_bond_pct": 50.0,
-      "open_heat_pct": 4.84,
-      "active_positions": 11,
+      "equity_pct": 52.7,
+      "liquid_bond_pct": 47.3,
+      "open_heat_pct": 5.0,
+      "active_positions": 10,
       "max_positions": 20
     },
     "balanced": {
-      "equity_pct": 100.0,
-      "liquid_bond_pct": 0.0,
-      "open_heat_pct": 9.53,
-      "active_positions": 12,
+      "equity_pct": 91.5,
+      "liquid_bond_pct": 8.5,
+      "open_heat_pct": 9.42,
+      "active_positions": 10,
       "max_positions": 20
     }
   }
