@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "regime": {
+    "status": "CASH_SHIELD",
+    "strict_throttle": 0.0,
+    "index_above_ema100": false,
+    "breadth_above_ema50_pct": 14.1,
+    "fdm": 1.2
+  },
+  "profiles": {
+    "defensive": {
+      "equity_pct": 42.9,
+      "liquid_bond_pct": 57.1,
+      "open_heat_pct": 0.0,
+      "active_positions": 10,
+      "max_positions": 20
+    },
+    "balanced": {
+      "equity_pct": 89.7,
+      "liquid_bond_pct": 10.3,
+      "open_heat_pct": 0.0,
+      "active_positions": 10,
+      "max_positions": 20
+    }
+  }
+}
