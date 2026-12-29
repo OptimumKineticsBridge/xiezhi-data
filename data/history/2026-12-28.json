@@ -4,21 +4,21 @@
     "status": "CASH_SHIELD",
     "strict_throttle": 0.0,
     "index_above_ema100": false,
-    "breadth_above_ema50_pct": 26.0,
+    "breadth_above_ema50_pct": 25.8,
     "fdm": 1.2
   },
   "profiles": {
     "defensive": {
       "equity_pct": 29.9,
       "liquid_bond_pct": 70.1,
-      "open_heat_pct": 1.22,
+      "open_heat_pct": 1.2,
       "active_positions": 7,
       "max_positions": 20
     },
     "balanced": {
       "equity_pct": 72.2,
       "liquid_bond_pct": 27.8,
-      "open_heat_pct": 2.85,
+      "open_heat_pct": 2.79,
       "active_positions": 8,
       "max_positions": 20
     }
