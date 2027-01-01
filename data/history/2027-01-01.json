@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "regime": {
+    "status": "CASH_SHIELD",
+    "strict_throttle": 0.0,
+    "index_above_ema100": false,
+    "breadth_above_ema50_pct": 19.3,
+    "fdm": 1.2
+  },
+  "profiles": {
+    "defensive": {
+      "equity_pct": 25.2,
+      "liquid_bond_pct": 74.8,
+      "open_heat_pct": 0.0,
+      "active_positions": 6,
+      "max_positions": 20
+    },
+    "balanced": {
+      "equity_pct": 48.9,
+      "liquid_bond_pct": 51.1,
+      "open_heat_pct": 0.0,
+      "active_positions": 5,
+      "max_positions": 20
+    }
+  }
+}
